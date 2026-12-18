@@ -1,0 +1,311 @@
+{
+  "name": "significant-volcanic-eruptions",
+  "title": "Significant Volcanic Eruptions since 4360 BC",
+  "description": "Tambora's eruption in 1815 killed about 60,000 people, more than all the eruptions since 1950 put together (about 42,000). About 900 significant eruptions since 4360 BC, those that killed people, caused moderate damage (about $1 million or more), reached explosivity 6 or more, or set off a tsunami or earthquake, with date, volcano, location, explosivity, deaths, injuries and damage, from NOAA's National Centers for Environmental Information. Updated monthly.",
+  "status": "monitored",
+  "version": "2026.12.0",
+  "keywords": [
+    "deadliest volcanic eruptions",
+    "volcanic eruptions list",
+    "volcano deaths by year",
+    "significant volcanic eruptions database",
+    "NOAA volcano data",
+    "volcanic explosivity index VEI",
+    "Tambora 1815",
+    "Krakatau 1883",
+    "eruptions since 1950",
+    "volcano tsunami",
+    "volcano damage",
+    "eruptions by country"
+  ],
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "Public domain in the United States: a work of the US National Oceanic and Atmospheric Administration (17 U.S.C. 105); NCEI asks for citation",
+      "path": "https://www.law.cornell.edu/uscode/text/17/105"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NOAA National Centers for Environmental Information (NCEI), Global Significant Volcanic Eruptions Database (doi:10.7289/V5JW8BSH)",
+      "path": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-search"
+    },
+    {
+      "title": "NCEI hazard service API used",
+      "path": "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/volcanoes"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 400,
+    "gate": {
+      "resources": {
+        "eruptions": {
+          "key": "id",
+          "minRows": 880,
+          "maxKeyLoss": 0.01
+        }
+      }
+    }
+  },
+  "resources": [
+    {
+      "path": "data/eruptions.csv",
+      "name": "eruptions",
+      "title": "Significant volcanic eruptions, one row per event",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "integer",
+            "description": "NCEI event id."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year (negative for BC)."
+          },
+          {
+            "name": "month",
+            "type": "integer",
+            "description": "Month, where known."
+          },
+          {
+            "name": "day",
+            "type": "integer",
+            "description": "Day, where known."
+          },
+          {
+            "name": "volcano",
+            "type": "string",
+            "description": "Volcano name as NCEI gives it."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory."
+          },
+          {
+            "name": "location",
+            "type": "string",
+            "description": "Region or island group."
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Volcano latitude, decimal degrees."
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Volcano longitude, decimal degrees."
+          },
+          {
+            "name": "elevation_m",
+            "type": "number",
+            "description": "Volcano elevation in metres."
+          },
+          {
+            "name": "volcano_type",
+            "type": "string",
+            "description": "Volcano type (for example Stratovolcano, Caldera, Shield)."
+          },
+          {
+            "name": "volcano_status",
+            "type": "string",
+            "description": "How the volcano's last eruption is dated (for example Historical, Holocene, Radiocarbon)."
+          },
+          {
+            "name": "vei",
+            "type": "integer",
+            "description": "Volcanic Explosivity Index, 0 (gentle) to 8 (largest); each step is about ten times more erupted material."
+          },
+          {
+            "name": "eruption",
+            "type": "boolean",
+            "description": "False for events that were not eruptions (for example a lahar or collapse without an eruption)."
+          },
+          {
+            "name": "agent_codes",
+            "type": "string",
+            "description": "What killed people, as NCEI codes: A avalanche, E electrical, F floods, G gas, I indirect (famine, disease), L lava, M mudflow (lahar), m secondary mudflow, P pyroclastic flow, S seismic, T tephra (ash), W waves (tsunami); several codes are joined with commas, and '?' means unknown."
+          },
+          {
+            "name": "deaths",
+            "type": "integer",
+            "description": "Deaths from the eruption itself."
+          },
+          {
+            "name": "deaths_total",
+            "type": "integer",
+            "description": "Total deaths, including those from tsunamis and earthquakes the eruption caused."
+          },
+          {
+            "name": "deaths_total_scale",
+            "type": "integer",
+            "description": "NCEI's order of magnitude of total deaths, given for most events with deaths and the only measure where no number is known: 0 none, 1 few (about 1-50), 2 some (51-100), 3 many (101-1,000), 4 very many (over 1,000)."
+          },
+          {
+            "name": "injuries",
+            "type": "integer",
+            "description": "Injuries from the eruption."
+          },
+          {
+            "name": "injuries_total",
+            "type": "integer",
+            "description": "Total injuries, including those from tsunamis and earthquakes the eruption caused."
+          },
+          {
+            "name": "missing",
+            "type": "integer",
+            "description": "People missing."
+          },
+          {
+            "name": "missing_total",
+            "type": "integer",
+            "description": "Total people missing, including those from tsunamis and earthquakes the eruption caused."
+          },
+          {
+            "name": "houses_destroyed",
+            "type": "integer",
+            "description": "Houses destroyed."
+          },
+          {
+            "name": "houses_destroyed_total",
+            "type": "integer",
+            "description": "Total houses destroyed, including those from tsunamis and earthquakes the eruption caused."
+          },
+          {
+            "name": "damage_million_usd",
+            "type": "number",
+            "description": "Damage in millions of US dollars of the time."
+          },
+          {
+            "name": "damage_million_usd_total",
+            "type": "number",
+            "description": "Total damage in millions of US dollars of the time, including those from tsunamis and earthquakes the eruption caused."
+          },
+          {
+            "name": "damage_total_scale",
+            "type": "integer",
+            "description": "NCEI's order of magnitude of total damage: 1 limited (under $1 million), 2 moderate ($1-5 million), 3 severe ($5-25 million), 4 extreme ($25 million or more)."
+          },
+          {
+            "name": "tsunami_event_id",
+            "type": "integer",
+            "description": "Linked NCEI tsunami event, if any."
+          },
+          {
+            "name": "earthquake_event_id",
+            "type": "integer",
+            "description": "Linked NCEI earthquake event, if any."
+          },
+          {
+            "name": "gvp_volcano_number",
+            "type": "integer",
+            "description": "Smithsonian Global Volcanism Program volcano number."
+          }
+        ],
+        "primaryKey": [
+          "id"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "deaths-by-eruption",
+      "title": "Tambora in 1815 killed about 60,000 people, more than all eruptions since 1950 combined",
+      "description": "Total deaths from each significant eruption since 1500 that killed people, including deaths from tsunamis it caused, on a logarithmic scale. Since 1950 eruptions have killed about 42,000 people in all; the deadliest was Nevado del Ruiz in 1985 (23,000).",
+      "resourceName": "eruptions",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 60,
+        "x": {
+          "tickFormat": "d",
+          "label": null,
+          "domain": [
+            1500,
+            2030
+          ]
+        },
+        "y": {
+          "grid": true,
+          "label": "Deaths (log scale)",
+          "type": "log",
+          "tickFormat": "~s"
+        },
+        "marks": [
+          {
+            "type": "dot",
+            "x": "year",
+            "y": "deaths_total",
+            "fill": "#111827",
+            "r": 2.5,
+            "fillOpacity": 0.7,
+            "filter": [
+              {
+                "field": "year",
+                "gte": 1500
+              },
+              {
+                "field": "deaths_total",
+                "gte": 1
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "x": 1815,
+                "y": 60000,
+                "label": "Tambora 1815"
+              }
+            ],
+            "x": "x",
+            "y": "y",
+            "text": "label",
+            "dx": 6,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "x": 1883,
+                "y": 36417,
+                "label": "Krakatau 1883"
+              }
+            ],
+            "x": "x",
+            "y": "y",
+            "text": "label",
+            "dx": 6,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "x": 1985,
+                "y": 23080,
+                "label": "Nevado del Ruiz 1985"
+              }
+            ],
+            "x": "x",
+            "y": "y",
+            "text": "label",
+            "dx": -6,
+            "textAnchor": "end"
+          }
+        ]
+      }
+    }
+  ]
+}

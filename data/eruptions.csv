@@ -1,0 +1,904 @@
+id,year,month,day,volcano,country,location,latitude,longitude,elevation_m,volcano_type,volcano_status,vei,eruption,agent_codes,deaths,deaths_total,deaths_total_scale,injuries,injuries_total,missing,missing_total,houses_destroyed,houses_destroyed_total,damage_million_usd,damage_million_usd_total,damage_total_scale,tsunami_event_id,earthquake_event_id,gvp_volcano_number
+5238,-4360,,,Macauley,New Zealand,Kermadec Is,-30.21,-178.475,238,Caldera,Holocene,6,true,,,,,,,,,,,,,,,,242021
+4468,-4350,,,Kikai,Japan,Ryukyu Is,30.793,130.305,704,Caldera,Historical,7,true,P,,,3,,,,,,,,,3,,,282060
+5237,-4050,,,Masaya,Nicaragua,Nicaragua,11.984,-86.169,594,Caldera,Historical,6,true,,,,,,,,,,,,,,,,344100
+5230,-4000,,,Witori,Papua New Guinea,New Britain-SW Pac,-5.575,150.516,724,Caldera,Historical,6,true,T,,,1,,,,,,,,,1,,,252080
+5236,-3580,,,Taal,Philippines,Luzon-Philippines,14.011,120.998,311,Stratovolcano,Historical,6,true,,,,,,,,,,,,,,,,273070
+5228,-3550,,,Pinatubo,Philippines,Luzon-Philippines,15.13,120.35,1486,Stratovolcano,Historical,6,true,,,,,,,,,,,,,,,,273083
+6646,-2420,,,Vesuvius,Italy,Italy,40.821,14.426,1281,Complex volcano,Historical,5,true,"P,T",,,,,,,,,,,,,,,211020
+5205,-2040,,,Long Island,Papua New Guinea,New Guinea-NE of,-5.358,147.12,1280,Complex volcano,Historical,6,true,,,,,,,,,,,,,,,,251050
+5235,-1900,,,Black Peak,United States,Alaska Peninsula,56.552,-158.785,1032,Stratovolcano,Radiocarbon,6,true,,,,,,,,,,,,,,,,312080
+5234,-1890,,,"Hudson, Cerro",Chile,Chile-S,-45.9,-72.97,1905,Stratovolcano,Historical,6,true,,,,,,,,,,,,,,,,358057
+5233,-1860,,,St. Helens,United States,US-Washington,46.2,-122.18,2549,Stratovolcano,Historical,6,true,,,,,,,,,,,,,,,,321050
+5232,-1750,,,Veniaminof,United States,Alaska Peninsula,56.17,-159.38,2507,Stratovolcano,Historical,6,true,,,,,,,,,,,,,,,,312070
+4645,-1645,,,Aniakchak,United States,Alaska Peninsula,56.88,-158.17,1341,Caldera,Historical,6,true,,,,,,,,,,,,,,,,312090
+1351,-1610,,,Santorini,Greece,Greece,36.404,25.396,367,Shield volcano,Historical,7,true,W,,,3,,,,,,,,,3,3,5877,212040
+5024,-1550,,,Redoubt,United States,Alaska-SW,60.485,-152.742,3108,Stratovolcano,Historical,,true,,,,,,,,,,,,,,,,313030
+5231,-1460,,,Taupo,New Zealand,New Zealand,-38.781,175.893,760,Caldera,Radiocarbon,6,true,,,,,,,,,,,,,,,,241070
+5229,-1370,,,Witori,Papua New Guinea,New Britain-SW Pac,-5.575,150.516,724,Caldera,Historical,6,true,,,,,,,,,,,,,,,,252080
+5227,-1050,,,Pinatubo,Philippines,Luzon-Philippines,15.13,120.35,1486,Stratovolcano,Historical,6,true,,,,,,,,,,,,,,,,273083
+6628,-1010,,,Tungurahua,Ecuador,Ecuador,-1.467,-78.442,5023,Stratovolcano,Historical,5,true,,,,3,,,,,,,,,,,,352080
+6627,-455,,,Cotopaxi,Ecuador,Ecuador,-0.677,-78.436,5911,Stratovolcano,Historical,4,true,M,,,1,,,,,,,,,,,,352050
+5226,-250,,,Raoul Island,New Zealand,Kermadec Is,-29.27,-177.92,516,Stratovolcano,Historical,6,true,,,,,,,,,,,,,,,,242030
+5324,-197,,,Santorini,Greece,Greece,36.404,25.396,367,Shield volcano,Historical,3,true,,,,,,,,,,,,,,3473,7795,212040
+41,-141,,,Etna,Italy,Italy,37.748,14.999,3357,Stratovolcano,Historical,,true,,40,40,1,,,,,,,,,,,,211060
+5225,-100,,,Okmok,United States,Aleutian Is,53.43,-168.13,1073,Shield volcano,Historical,6,true,,,,,,,,,,,,,,,,311290
+5224,-50,,,Apoyeque,Nicaragua,Nicaragua,12.242,-86.342,518,Pyroclastic shield,Radiocarbon,6,true,,,,,,,,,,,,,,,,344091
+4904,46,,,Santorini,Greece,Greece,36.404,25.396,367,Shield volcano,Historical,3,true,,,,,,,,,,,,,,21,,212040
+5212,50,,,Ambrym,Vanuatu,Vanuatu-SW Pacific,-16.25,168.12,1334,Pyroclastic shield,Historical,6,true,,,,,,,,,,,,,,,,257040
+5204,60,,,Churchill,United States,Alaska-E,61.38,-141.75,5005,Stratovolcano,Radiocarbon,6,true,,,,,,,,,,,,,,,,315030
+1348,79,8,25,Vesuvius,Italy,Italy,40.821,14.426,1281,Complex volcano,Historical,5,true,"P,T",2100,2100,4,,,,,,,,,,3093,58,211020
+4968,200,,,"Arhab, Harra of",Yemen,Arabia-S,15.603,44.098,3100,Volcanic field,Historical,,true,,,,,,,,,,,,,1,,,231090
+1904,233,,,Taupo,New Zealand,New Zealand,-38.781,175.893,760,Caldera,Radiocarbon,6,true,,,,,,,,,,,,,,,,241070
+5211,240,,,Ksudach,Russia,Kamchatka,51.844,157.572,1079,Stratovolcano,Historical,6,true,,,,,,,,,,,,,,,,300050
+2069,350,,,St. Andrew Strait,Papua New Guinea,Admiralty Is-SW Paci,-2.38,147.35,270,Complex volcano,Historical,,true,,,,3,,,,,,,,,,,,250010
+5025,350,,,Augustine,United States,Alaska-SW,59.363,-153.435,1218,Lava dome,Historical,,true,,,,,,,,,,,,,,,,313010
+4562,416,,,Krakatau,Indonesia,Indonesia,-6.101,105.423,285,Caldera,Historical,,true,W,,,3,,,,,,,,,4,39,,262000
+3665,450,,,Ilopango,El Salvador,El Salvador,13.672,-89.053,450,Caldera,Historical,6,true,,30000,30000,4,,,,,,,,,,,,343060
+4967,500,,,"Arhab, Harra of",Yemen,Arabia-S,15.603,44.098,3100,Volcanic field,Historical,,true,,,,,,,,,,,,,1,,,231090
+4497,590,,,San Salvador,El Salvador,El Salvador,13.734,-89.294,1893,Stratovolcano,Historical,,true,,,,1,,,,,,,,,,,,343050
+1352,640,,,"Uwayrid, Harrat",Saudi Arabia,Arabia-W,27.08,37.25,1920,Volcanic field,Anthropology,2,true,T,,,1,,,,,,,,,,,,231020
+7404,653,,,Dakataua,Papua New Guinea,New Britain-SW Pac,-5.046,150.1,408,Caldera,Anthropology,6,true,,,,,,,,,,,,,,,,252040
+2177,683,,,Rabaul,Papua New Guinea,New Britain-SW Pac,-4.246,152.194,688,Pyroclastic shield,Historical,6,true,,,,,,,,,,,,,,,,252140
+5210,710,,,Witori,Papua New Guinea,New Britain-SW Pac,-5.575,150.516,724,Caldera,Historical,6,true,,,,,,,,,,,,,,,,252080
+843,764,,,Aira,Japan,Kyushu-Japan,31.577,130.659,1117,Stratovolcano,Historical,4,true,"T,L",80,80,2,,,,,,,,,,,,282080
+844,766,7,20,Aira,Japan,Kyushu-Japan,31.577,130.659,1117,Stratovolcano,Historical,3,true,,,,3,,,,,,,,,,61,7341,282080
+8,787,,,Vesuvius,Italy,Italy,40.821,14.426,1281,Complex volcano,Historical,3,true,,,,1,,,,,,,,,1,,,211020
+3297,847,,,Churchill,United States,Alaska-E,61.38,-141.75,5005,Stratovolcano,Radiocarbon,6,true,,,,,,,,,,,,,,,,315030
+5144,920,,,Katla,Iceland,Iceland-S,63.633,-19.083,1490,Subglacial volcano,Historical,4,true,,,,,,,,,,,,,,,,372030
+5208,930,,,Ceboruco,Mexico,Mexico,21.125,-104.508,2280,Stratovolcano,Historical,6,true,,,,,,,,,,,,,,,,341030
+5146,934,,,Katla,Iceland,Iceland-S,63.633,-19.083,1490,Subglacial volcano,Historical,4,true,,,,,,,,,,,,,1,,,372030
+5207,946,,,Changbaishan,North Korea,China-E,41.98,128.08,2744,Stratovolcano,Historical,7,true,,,,,,,,,,,,,,,,305060
+5147,950,,,Katla,Iceland,Iceland-S,63.633,-19.083,1490,Subglacial volcano,Historical,,true,,,,,,,,,,,,,,,,372030
+4845,1050,,,Santorini,Greece,Greece,36.404,25.396,367,Shield volcano,Historical,,true,,,,,,,,,,,,,,3102,,212040
+4241,1104,10,15,Hekla,Iceland,Iceland-S,63.983,-19.666,1490,Stratovolcano,Historical,5,true,,,,,,,,,,,,,1,,,372070
+5149,1151,,,Krysuvik-Trolladyngja,Iceland,Iceland-SW,63.917,-22.067,360,Crater rows,Historical,1,true,,,,,,,,,,,,,1,,,371030
+4242,1158,1,19,Hekla,Iceland,Iceland-S,63.983,-19.666,1490,Stratovolcano,Historical,4,true,,,,,,,,,,,,,1,,,372070
+1,1169,2,4,Etna,Italy,Italy,37.748,14.999,3357,Stratovolcano,Historical,,true,"S,W",,16000,4,,,,,,,,,4,2852,421,211060
+4846,1169,2,11,Etna,Italy,Italy,37.748,14.999,3357,Stratovolcano,Historical,,true,,,,,,,,,,,,,,3107,,211060
+4224,1177,,,Katla,Iceland,Iceland-S,63.633,-19.083,1490,Subglacial volcano,Historical,3,true,,,,,,,,,,,,,1,,,372030
+4243,1206,12,4,Hekla,Iceland,Iceland-S,63.983,-19.666,1490,Stratovolcano,Historical,2,true,,,,,,,,,,,,,1,,,372070
+4966,1250,,,Fentale,Ethiopia,Africa-NE,8.985,39.906,2007,Stratovolcano,Historical,,true,,,,,,,,,,,,,,,,221190
+4225,1262,,,Katla,Iceland,Iceland-S,63.633,-19.083,1490,Subglacial volcano,Historical,3,true,F,,,1,,,,,,,,,,,,372030
+5206,1280,,,Quilotoa,Ecuador,Ecuador,-0.859,-78.904,3914,Caldera,Radiocarbon,6,true,,,,,,,,,,,,,,,,352060
+4244,1300,7,11,Hekla,Iceland,Iceland-S,63.983,-19.666,1490,Stratovolcano,Historical,4,true,,,600,3,,,,,,,,,,,,372070
+10,1302,,,Ischia,Italy,Italy,40.73,13.897,789,Complex volcano,Historical,,true,,,,1,,,,,,,,,,,,211030
+116,1311,,,Kelud,Indonesia,Java,-7.935,112.314,1730,Stratovolcano,Historical,3,true,,,,1,,,,,,,,,,,,263280
+4226,1311,1,18,Katla,Iceland,Iceland-S,63.633,-19.083,1490,Subglacial volcano,Historical,4,true,F,,,2,,,,,,,,,,,,372030
+5844,1329,6,28,Etna,Italy,Italy,37.748,14.999,3357,Stratovolcano,Historical,3,true,,,,,,,,,,,,,1,3112,9973,211060
+2,1329,7,15,Etna,Italy,Italy,37.748,14.999,3357,Stratovolcano,Historical,3,true,I,,,3,,,,,,,,,,,,211060
+949,1331,12,,Asosan,Japan,Kyushu-Japan,32.885,131.085,1592,Caldera,Historical,2,true,,,,1,,,,,,,,,,,,282110
+117,1334,,,Kelud,Indonesia,Java,-7.935,112.314,1730,Stratovolcano,Historical,3,true,M,,,1,,,,,,,,,,,,263280
+4245,1341,5,19,Hekla,Iceland,Iceland-S,63.983,-19.666,1490,Stratovolcano,Historical,3,true,,,,,,,,,,,,,1,,,372070
+4227,1357,,,Katla,Iceland,Iceland-S,63.633,-19.083,1490,Subglacial volcano,Historical,4,true,,,,,,,,,,,,,1,,,372030
+4326,1362,6,5,Oraefajokull,Iceland,Iceland-SE,64,-16.65,2010,Stratovolcano,Historical,5,true,"T,F",220,220,3,,,,,,,,,,,,374010
+6585,1375,,,"Chichon, El",Mexico,Mexico,17.36,-93.23,1150,Tuff cone,Historical,5,true,M,,,2,,,,,,,,,,,,341120
+118,1376,,,Kelud,Indonesia,Java,-7.935,112.314,1730,Stratovolcano,Historical,3,true,,,,1,,,,,,,,,,,,263280
+119,1385,,,Kelud,Indonesia,Java,-7.935,112.314,1730,Stratovolcano,Historical,3,true,,,,1,,,,,,,,,,,,263280
+4246,1389,12,1,Hekla,Iceland,Iceland-S,63.983,-19.666,1490,Stratovolcano,Historical,3,true,,,,,,,,,,,,,1,,,372070
+1203,1410,3,5,Nasudake,Japan,Honshu-Japan,37.125,139.963,1915,Stratovolcano,Historical,3,true,,180,180,3,,,,,,,,,,,,283150
+4449,1430,,,Kuwae,Vanuatu,Vanuatu-SW Pacific,-16.83,168.523,-2,Caldera,Historical,,true,P,,,3,,,,,,,,,,,,257070
+846,1471,11,3,Aira,Japan,Kyushu-Japan,31.577,130.659,1117,Stratovolcano,Historical,5,true,P,,,3,,,,,,,,,,,,282080
+5150,1477,2,,Bardarbunga,Iceland,Iceland-NE,64.633,-17.516,2000,Stratovolcano,Historical,6,true,,,,,,,,,,,,,1,,,373030
+960,1485,1,,Asosan,Japan,Kyushu-Japan,32.885,131.085,1592,Caldera,Historical,2,true,,1,1,1,,,,,,,,,,,,282110
+5148,1500,,,Katla,Iceland,Iceland-S,63.633,-19.083,1490,Subglacial volcano,Historical,4,true,,,,,,,,,,,,,1,,,372030
+4248,1510,7,25,Hekla,Iceland,Iceland-S,63.983,-19.666,1490,Stratovolcano,Historical,4,true,T,1,1,1,,,,,,,,,,,,372070
+6644,1510,10,15,Hekla,Iceland,Iceland-S,63.983,-19.666,1490,Stratovolcano,Historical,4,true,I,,,3,,,,,,,,,,,,372070
+14,1536,3,26,Etna,Italy,Italy,37.748,14.999,3357,Stratovolcano,Historical,3,true,T,1,1,1,,,,,,,,,,,,211060
+36,1538,9,29,Campi Flegrei,Italy,Italy,40.827,14.139,458,Caldera,Historical,3,true,T,24,24,1,,,,,,,,,,,,211010
+4583,1540,,,Augustine,United States,Alaska-SW,59.363,-153.435,1218,Lava dome,Historical,4,true,,,,,,,,,,,,,,2874,,313010
+7579,1541,9,11,Agua,Guatemala,Guatemala,14.465,-90.743,3760,Stratovolcano,Holocene,,false,m,1300,1300,4,,,,,,,,,,,,342100
+663,1550,,,Kie Besi,Indonesia,Halmahera-Indonesia,0.32,127.4,1357,Stratovolcano,Historical,3,true,,,,,,,,,,,,,1,5863,,268070
+594,1550,11,,Dukono,Indonesia,Halmahera-Indonesia,1.699,127.878,1273,Complex volcano,Historical,3,true,,,,1,,,,,,,,,,,,268010
+4460,1564,12,31,Gamkonora,Indonesia,Halmahera-Indonesia,1.38,127.53,1635,Stratovolcano,Historical,3,true,,,,1,,,,,,,,,,,,268040
+3580,1565,8,,Pacaya,Guatemala,Guatemala,14.382,-90.601,2569,Complex volcano,Historical,3,true,,,,,,,,,,,,,1,,9788,342110
+904,1566,10,31,Kirishimayama,Japan,Kyushu-Japan,31.934,130.862,1700,Shield volcano,Historical,3,true,,,,3,,,,,,,,,,,,282090
+2227,1568,,,Savo,Solomon Is.,Solomon Is-SW Pacifi,-9.13,159.82,485,Stratovolcano,Historical,3,true,"P,T,M",1001,1001,4,,,,,,,,,,,,255070
+4498,1570,,,Mombacho,Nicaragua,Nicaragua,11.826,-85.968,1344,Stratovolcano,Holocene,,true,A,400,400,3,,,,,,,,,,,,344110
+745,1572,,,Taal,Philippines,Luzon-Philippines,14.011,120.998,311,Stratovolcano,Historical,3,true,L,,,,,,,,,,,,2,,,273070
+3473,1576,,,Colima,Mexico,Mexico,19.514,-103.62,3850,Stratovolcano,Historical,3,true,,,,1,,,,,,,,,,,,341040
+6984,1580,,,Billy Mitchell,Papua New Guinea,Bougainville-SW Paci,-6.09,155.225,1544,Pyroclastic shield,Radiocarbon,6,true,,,,,,,,,,,,,,,,255011
+4345,1580,5,1,Sao Jorge,Portugal,Azores,38.65,-28.08,1053,Fissure vent,Historical,3,true,P,10,10,1,,,,,,,,,,,,382030
+4229,1580,8,11,Katla,Iceland,Iceland-S,63.633,-19.083,1490,Subglacial volcano,Historical,4,true,,,,,,,,,,,,,,,,372030
+3543,1581,12,26,Fuego,Guatemala,Guatemala,14.473,-90.88,3763,Stratovolcano,Historical,4,true,,,,,,,,,,,,,1,,,342090
+126,1586,,,Kelud,Indonesia,Java,-7.935,112.314,1730,Stratovolcano,Historical,5,true,,10000,10000,4,,,,,,,,,,,,263280
+61,1587,,,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,4,true,,,,1,,,,,,,,,,,,263250
+6584,1590,1,15,Colima,Mexico,Mexico,19.514,-103.62,3850,Stratovolcano,Historical,3,true,I,,,3,,,,,,,,,,,,341040
+294,1593,,,Raung,Indonesia,Java,-8.119,114.056,3260,Stratovolcano,Historical,5,true,,,,3,,,,,,,,,,,,263340
+3830,1595,3,12,"Ruiz, Nevado del",Colombia,Colombia,4.892,-75.324,5279,Stratovolcano,Historical,4,true,M,636,636,3,,,,,,,,,,,,351020
+1106,1596,5,1,Asamayama,Japan,Honshu-Japan,36.406,138.523,2568,Complex volcano,Historical,2,true,T,,,3,,,,,,,,,,,,283110
+295,1597,,,Raung,Indonesia,Java,-8.119,114.056,3260,Stratovolcano,Historical,3,true,T,,,1,,,,,,,,,,,,263340
+4249,1597,1,3,Hekla,Iceland,Iceland-S,63.983,-19.666,1490,Stratovolcano,Historical,4,true,,,,,,,,,,,,,1,,,372070
+472,1598,,,Banda Api,Pacific Ocean,Banda Sea,-4.523,129.881,596,Caldera,Historical,3,true,,,,1,,,,,,,,,,,,265090
+4480,1598,5,13,Asamayama,Japan,Honshu-Japan,36.406,138.523,2568,Complex volcano,Historical,2,true,T,800,800,3,,,,,,,,,,,,283110
+4052,1600,2,19,Huaynaputina,Peru,Peru,-16.614,-70.854,4679,Stratovolcano,Historical,6,true,,1500,1500,4,,,,,,,,,,,814,354030
+2589,1606,1,23,Hachijojima,Japan,Izu Is-Japan,33.137,139.766,854,Stratovolcano,Historical,2,true,,,,,,,,,,,,,,219,,284050
+607,1608,7,18,Gamalama,Indonesia,Halmahera-Indonesia,0.81,127.332,1714,Stratovolcano,Historical,3,true,,,,1,,,,,,,,,1,222,,268060
+4466,1609,,,Tengchong,China,China-S,25.23,98.5,2865,Pyroclastic cone,Historical,,true,E,,,1,,,,,,,,,,,,275110
+474,1615,3,,Banda Api,Pacific Ocean,Banda Sea,-4.523,129.881,596,Caldera,Historical,3,true,,,,,,,,,,,,,2,,,265090
+3546,1617,,,Fuego,Guatemala,Guatemala,14.473,-90.88,3763,Stratovolcano,Historical,3,true,,,,,,,,,,,,,,,,342090
+4231,1625,9,2,Katla,Iceland,Iceland-S,63.633,-19.083,1490,Subglacial volcano,Historical,5,true,,,,,,,,,,,,,,,,372030
+4511,1629,,,Grimsvotn,Iceland,Iceland-NE,64.416,-17.316,1719,Caldera,Historical,2,true,F,4,4,1,,,,,,,,,,,,373010
+4362,1630,9,3,Furnas,Portugal,Azores,37.77,-25.32,805,Stratovolcano,Historical,4,true,"M,T",200,200,3,,,,,,,,,,,,382100
+43,1631,2,14,Dama Ali,Ethiopia,Africa-NE,11.28,41.63,1068,Shield volcano,Historical,,true,S,50,50,1,,,,,,,,,2,,920,221141
+1349,1631,12,16,Vesuvius,Italy,Italy,40.821,14.426,1281,Complex volcano,Historical,5,true,"P,E,M",4000,4000,4,,,,,,,,,4,3129,9756,211020
+4250,1636,5,15,Hekla,Iceland,Iceland-S,63.983,-19.666,1490,Stratovolcano,Historical,3,true,,,,,,,,,,,,,1,,,372070
+296,1638,,,Raung,Indonesia,Java,-8.119,114.056,3260,Stratovolcano,Historical,4,true,M,1001,1001,4,,,,,,,,,,,,263340
+3959,1640,,,Tungurahua,Ecuador,Ecuador,-1.467,-78.442,5023,Stratovolcano,Historical,3,true,P,5000,5000,4,,,,,,,,,,,,352080
+2676,1640,7,31,Hokkaido-Komagatake,Japan,Hokkaido-Japan,42.063,140.677,1131,Stratovolcano,Historical,5,true,W,,700,3,,,,,,20,,,1,253,942,285020
+664,1646,7,19,Kie Besi,Indonesia,Halmahera-Indonesia,0.32,127.4,1357,Stratovolcano,Historical,4,true,P,,,3,,,,,,,,,,5754,10519,268070
+7589,1650,9,27,Kolumbo,Greece,Greece,36.524,25.483,-18,Volcanic complex,Holocene,4,true,W,,,,,,,,,,,,,6189,,212042
+1356,1650,9,29,Kolumbo,Greece,Greece,36.524,25.483,-18,Volcanic complex,Holocene,4,true,"G,W,T",120,120,3,,,,,,,,,1,269,,212042
+7590,1650,11,4,Kolumbo,Greece,Greece,36.524,25.483,-18,Volcanic complex,Holocene,4,true,"W,G",20,20,1,,,,,,,,,,6190,,212042
+7591,1650,12,6,Kolumbo,Greece,Greece,36.524,25.483,-18,Volcanic complex,Holocene,4,true,W,,,,,,,,,,,,,6191,,212042
+3662,1659,9,30,San Salvador,El Salvador,El Salvador,13.734,-89.294,1893,Stratovolcano,Historical,3,true,S,,,,,,,,,,,,,,6879,343050
+457,1659,11,11,Teon,Pacific Ocean,Banda Sea,-6.976,129.144,728,Stratovolcano,Historical,4,true,,,,,,,,,,,,,,285,,265050
+1357,1660,,,Long Island,Papua New Guinea,New Guinea-NE of,-5.358,147.12,1280,Complex volcano,Historical,6,true,"T,P,W,I",2000,2000,4,,,,,,,,,3,5482,,251050
+458,1660,2,,Teon,Pacific Ocean,Banda Sea,-6.976,129.144,728,Stratovolcano,Historical,4,true,"G,T",3,3,1,,,,,,,,,,,,265050
+3900,1660,10,27,Guagua Pichincha,Ecuador,Ecuador,-0.171,-78.598,4784,Stratovolcano,Historical,4,true,P,,,,,,,,,,,,2,,1017,352020
+4232,1660,11,3,Katla,Iceland,Iceland-S,63.633,-19.083,1490,Subglacial volcano,Historical,4,true,,,,,,,,,,,,,1,,,372030
+2693,1663,8,16,Toya,Japan,Hokkaido-Japan,42.544,140.839,733,Stratovolcano,Historical,5,true,"T,P",5,5,1,,,,,,,,,,,,285030
+4467,1664,,,Io-Torishima,Japan,Ryukyu Is,27.881,128.223,212,Complex volcano,Historical,,true,A,,,1,,,,,,,,,1,293,,282020
+4476,1664,4,15,Unzendake,Japan,Kyushu-Japan,32.761,130.299,1483,Complex volcano,Historical,2,true,m,30,30,1,,,,,,,,,,,,282100
+1350,1669,3,11,Etna,Italy,Italy,37.748,14.999,3357,Stratovolcano,Historical,3,true,,,,3,,,,,,,,,,,1057,211060
+6246,1669,3,19,Etna,Italy,Italy,37.748,14.999,3357,Stratovolcano,Historical,3,true,L,2,2,1,5,5,,,,,,,,,,211060
+4447,1670,,,Ambae,Vanuatu,Vanuatu-SW Pacific,-15.389,167.835,1496,Shield volcano,Historical,2,true,L,,,3,,,,,,,,,,,,257030
+4339,1672,4,24,Fayal,Portugal,Azores,38.576,-28.713,1041,Stratovolcano,Historical,2,true,,3,3,1,,,,,,,,,,,,382010
+64,1672,8,4,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,3,true,P,3000,3000,4,,,,,,,,,,,,263250
+599,1673,5,20,Gamkonora,Indonesia,Halmahera-Indonesia,1.38,127.53,1635,Stratovolcano,Historical,5,true,W,,,3,,,,,,,,,1,312,,268040
+4367,1677,11,22,La Palma,Spain,Canary Is,28.57,-17.83,2426,Stratovolcano,Historical,2,true,G,1,1,1,,,,,,,,,,,,383010
+4969,1679,9,21,Zukur,Yemen,Red Sea,14.02,42.75,624,Shield volcano,Holocene,,true,,,,,,,,,,,,,,,8202,221021
+23,1682,8,12,Vesuvius,Italy,Italy,40.821,14.426,1281,Complex volcano,Historical,3,true,,4,4,1,,,,,,,,,,,,211020
+4275,1684,12,,Grimsvotn,Iceland,Iceland-NE,64.416,-17.316,1719,Caldera,Historical,2,true,F,1,1,1,,,,,,,,,,,,373010
+2505,1690,,,Guntur,Indonesia,Java,-7.143,107.841,2251,Complex volcano,Historical,3,true,,,,1,,,,,,,,,,,,263130
+4847,1690,2,3,Vesuvius,Italy,Italy,40.821,14.426,1281,Complex volcano,Historical,3,true,W,,,,,,,,,,,,,3138,,211020
+466,1692,6,4,Serua,Pacific Ocean,Banda Sea,-6.312,130.017,608,Stratovolcano,Historical,4,true,L,,,2,,,,,,,,,,,,265070
+4724,1693,1,9,Etna,Italy,Italy,37.748,14.999,3357,Stratovolcano,Historical,,true,,,,,,,,,,,,,,,1129,211060
+4251,1693,2,13,Hekla,Iceland,Iceland-S,63.983,-19.666,1490,Stratovolcano,Historical,4,true,,,,,,,,,,,,,,347,,372070
+477,1694,11,20,Banda Api,Pacific Ocean,Banda Sea,-4.523,129.881,596,Caldera,Historical,3,true,,,,2,,,,,,,,,,,,265090
+2527,1698,,,Ciremai,Indonesia,Java,-6.895,108.408,3039,Stratovolcano,Historical,3,true,,,,1,,,,,,,,,,,,263170
+4503,1698,,,Cotopaxi,Ecuador,Ecuador,-0.677,-78.436,5911,Stratovolcano,Historical,3,true,M,,,2,,,,,,,,,,,,352050
+1380,1698,5,,Vesuvius,Italy,Italy,40.821,14.426,1281,Complex volcano,Historical,3,true,,,,,,,,,,,,,,3141,,211020
+4374,1706,5,5,Tenerife,Spain,Canary Is,28.271,-16.641,3715,Stratovolcano,Historical,2,true,,,,,,,,,,,,,3,375,,383030
+4848,1707,5,,Santorini,Greece,Greece,36.404,25.396,367,Shield volcano,Historical,3,true,,,,,,,,,,,,,,3148,,212040
+1065,1707,12,16,Fujisan,Japan,Honshu-Japan,35.361,138.728,3776,Stratovolcano,Historical,4,true,,,,1,,,,,75,75,,,1,,1178,283030
+578,1711,12,11,Awu,Indonesia,Sangihe Is-Indonesia,3.689,125.447,1318,Stratovolcano,Historical,3,true,P,3000,3000,4,,,,,,,,,,,,267040
+5151,1712,1,15,Bardarbunga,Iceland,Iceland-NE,64.633,-17.516,2000,Stratovolcano,Historical,2,true,,,,,,,,,,,,,1,,,373030
+4849,1714,6,30,Vesuvius,Italy,Italy,40.821,14.426,1281,Complex volcano,Historical,,true,,,,,,,,,,,,,,3150,,211020
+128,1716,7,20,Kelud,Indonesia,Java,-7.935,112.314,1730,Stratovolcano,Historical,2,true,M,,,1,,,,,,,,,,,,263280
+752,1716,9,24,Taal,Philippines,Luzon-Philippines,14.011,120.998,311,Stratovolcano,Historical,4,true,,,,1,,,,,,,,,3,387,1205,273070
+5152,1716,10,5,Bardarbunga,Iceland,Iceland-NE,64.633,-17.516,2000,Stratovolcano,Historical,2,true,,,,,,,,,,,,,1,,,373030
+915,1716,11,9,Kirishimayama,Japan,Kyushu-Japan,31.934,130.862,1700,Shield volcano,Historical,3,true,,1,1,1,31,31,,,,,,,,,,282090
+916,1717,2,7,Kirishimayama,Japan,Kyushu-Japan,31.934,130.862,1700,Shield volcano,Historical,3,true,,1,1,1,30,30,,,,,,,,,,282090
+5153,1717,8,4,Bardarbunga,Iceland,Iceland-NE,64.633,-17.516,2000,Stratovolcano,Historical,3,true,,,,,,,,,,,,,1,,,373030
+3551,1717,8,27,Fuego,Guatemala,Guatemala,14.473,-90.88,3763,Stratovolcano,Historical,4,true,S,,,2,,,,,,3000,,,3,6032,10893,342090
+4342,1718,2,1,Pico,Portugal,Azores,38.47,-28.4,2351,Stratovolcano,Historical,2,true,,2,2,1,,,,,,,,,,,,382020
+4233,1721,5,11,Katla,Iceland,Iceland-S,63.633,-19.083,1490,Subglacial volcano,Historical,5,true,,,,,,,,,,,,,1,,,372030
+1133,1721,6,22,Asamayama,Japan,Honshu-Japan,36.406,138.523,2568,Complex volcano,Historical,1,true,T,15,15,1,,,,,,,,,,,,283110
+5154,1726,2,1,Bardarbunga,Iceland,Iceland-NE,64.633,-17.516,2000,Stratovolcano,Historical,1,true,,,,,,,,,,,,,1,,,373030
+4327,1727,8,3,Oraefajokull,Iceland,Iceland-SE,64,-16.65,2010,Stratovolcano,Historical,4,true,F,3,3,1,,,,,,,,,,,,374010
+5155,1729,2,1,Bardarbunga,Iceland,Iceland-NE,64.633,-17.516,2000,Stratovolcano,Historical,1,true,,,,,,,,,,,,,1,,,373030
+4316,1729,6,30,Krafla,Iceland,Iceland-NE,65.715,-16.728,800,Caldera,Historical,2,true,,,,,,,,,,,,,1,,,373080
+297,1730,,,Raung,Indonesia,Java,-8.119,114.056,3260,Stratovolcano,Historical,3,true,"M,T",,,3,,,,,,,,,,,,263340
+4490,1730,,,Tseax River Cone,Canada,Canada,55.111,-128.899,612,Pyroclastic cone,Radiocarbon,,true,G,,,1,,,,,,,,,,,,320100
+4377,1730,9,1,Lanzarote,Spain,Canary Is,29.03,-13.63,670,Fissure vent,Historical,2,true,,,,1,,,,,,,,,,,,383060
+17,1737,5,20,Vesuvius,Italy,Italy,40.821,14.426,1281,Complex volcano,Historical,3,true,T,2,2,1,,,,,,,,,2,,,211020
+2673,1741,8,23,Oshima-Oshima,Japan,Hokkaido-Japan,41.51,139.367,732,Stratovolcano,Historical,4,true,"W,S",,2000,4,,,,,,871,,,3,419,,285010
+3918,1742,6,15,Cotopaxi,Ecuador,Ecuador,-0.677,-78.436,5911,Stratovolcano,Historical,3,true,M,,,3,,,,,,,,,3,,,352050
+3919,1742,12,9,Cotopaxi,Ecuador,Ecuador,-0.677,-78.436,5911,Stratovolcano,Historical,3,true,M,,,3,,,,,,,,,3,,,352050
+753,1749,8,11,Taal,Philippines,Luzon-Philippines,14.011,120.998,311,Stratovolcano,Historical,3,true,,,,1,,,,,,,,,3,431,1304,273070
+5145,1753,10,15,Grimsvotn,Iceland,Iceland-NE,64.416,-17.316,1719,Caldera,Historical,2,true,,,,,,,,,,,,,1,,,373010
+754,1754,11,28,Taal,Philippines,Luzon-Philippines,14.011,120.998,311,Stratovolcano,Historical,4,true,"W,T",,12,1,,,,,,,,,4,2853,1328,273070
+4234,1755,10,17,Katla,Iceland,Iceland-S,63.633,-19.083,1490,Subglacial volcano,Historical,4,true,E,2,2,1,,,,,,,,,,,,372030
+4512,1757,7,9,Sao Jorge,Portugal,Azores,38.65,-28.08,1053,Fissure vent,Historical,0,true,S,,1053,4,,,,,,,,,3,,1348,382030
+665,1760,,,Kie Besi,Indonesia,Halmahera-Indonesia,0.32,127.4,1357,Stratovolcano,Historical,4,true,M,2000,2000,4,,,,,,,,,,,,268070
+4489,1762,,,Klyuchevskoy,Russia,Kamchatka,56.056,160.642,4754,Stratovolcano,Historical,2,true,,,,1,,,,,,,,,,,,300260
+4252,1766,4,5,Hekla,Iceland,Iceland-S,63.983,-19.666,1490,Stratovolcano,Historical,4,true,,,,,,,,,,,,,1,,,372070
+704,1766,7,20,Mayon,Philippines,Luzon-Philippines,13.257,123.685,2462,Stratovolcano,Historical,3,true,m,49,49,1,,,,,,,,,,,,273030
+3927,1768,4,4,Cotopaxi,Ecuador,Ecuador,-0.677,-78.436,5911,Stratovolcano,Historical,4,true,M,,,3,,,,,,,,,3,,,352050
+7542,1770,,,Dempo,Indonesia,Sumatra,-4.016,103.121,3142,Stratovolcano,Historical,,true,,,,,,,,,,,,,3,500,9532,261230
+617,1772,5,9,Gamalama,Indonesia,Halmahera-Indonesia,0.81,127.332,1714,Stratovolcano,Historical,3,true,T,35,35,1,,,,,,,,,,504,,268060
+4453,1772,8,12,Papandayan,Indonesia,Java,-7.32,107.73,2665,Stratovolcano,Historical,3,true,A,2957,2957,4,,,,,,,,,,,,263100
+618,1773,2,2,Gamalama,Indonesia,Halmahera-Indonesia,0.81,127.332,1714,Stratovolcano,Historical,2,true,I,,,2,,,,,,,,,,,,268060
+619,1775,,,Gamalama,Indonesia,Halmahera-Indonesia,0.81,127.332,1714,Stratovolcano,Historical,3,true,"P,I",1300,1300,4,,,,,,,,,,,,268060
+4520,1775,,,Lokon-Empung,Indonesia,Sulawesi-Indonesia,1.358,124.792,1580,Stratovolcano,Historical,3,true,,,,1,,,,,,,,,,,,266100
+2813,1778,,,Raikoke,Russia,Kuril Is,48.292,153.25,551,Stratovolcano,Historical,4,true,T,15,15,1,,,,,,,,,,,,290250
+9,1779,8,8,Vesuvius,Italy,Italy,40.821,14.426,1281,Complex volcano,Historical,3,true,,,,1,,,,,,,,,,,,211020
+858,1779,11,8,Aira,Japan,Kyushu-Japan,31.577,130.659,1117,Stratovolcano,Historical,4,true,"T,W,I",153,153,3,,,,,,,,,,,,282080
+4469,1780,2,9,Aira,Japan,Kyushu-Japan,31.577,130.659,1117,Stratovolcano,Historical,4,true,F,,,3,,,,,,,,,,,,282080
+2591,1780,7,27,Aogashima,Japan,Izu Is-Japan,32.458,139.759,423,Stratovolcano,Historical,3,true,,7,7,1,,,,,,,,,,,,284060
+4523,1780,9,9,Aira,Japan,Kyushu-Japan,31.577,130.659,1117,Stratovolcano,Historical,4,true,,,,,,,,,,,,,2,525,,282080
+5904,1780,10,31,Aira,Japan,Kyushu-Japan,31.577,130.659,1117,Stratovolcano,Historical,,true,,,,,,,,,,,,,,528,,282080
+859,1781,4,11,Aira,Japan,Kyushu-Japan,31.577,130.659,1117,Stratovolcano,Historical,4,true,W,23,38,1,,,,,,,,,1,529,,282080
+7549,1783,4,10,Aogashima,Japan,Izu Is-Japan,32.458,139.759,423,Stratovolcano,Historical,3,true,T,7,7,1,,,,,61,61,,,,,,284060
+1145,1783,8,5,Asamayama,Japan,Honshu-Japan,36.406,138.523,2568,Complex volcano,Historical,4,true,"F,P,I",1491,1491,4,,,,,,,,,,,,283110
+6570,1784,,,Hualalai,United States,Hawaiian Is,19.692,-155.87,2523,Shield volcano,Historical,0,true,L,,,1,,,,,,,,,,,,332040
+4280,1784,4,,Grimsvotn,Iceland,Iceland-NE,64.416,-17.316,1719,Caldera,Historical,4,true,I,,9350,4,,,,,,,,,,,,373010
+5804,1784,7,,Coropuna,Peru,Peru,-15.52,-72.65,6377,Stratovolcano,Historical,,true,,,,,,,,,,,,,1,,,354003
+2592,1785,4,18,Aogashima,Japan,Izu Is-Japan,32.458,139.759,423,Stratovolcano,Historical,3,true,,135,135,3,,,,,,,,,,,,284060
+4456,1786,,,Dieng Volcanic Complex,Indonesia,Java,-7.2,109.879,2565,Complex volcano,Historical,2,true,A,38,38,1,,,,,,,,,,,,263200
+4486,1789,,,Izu-Oshima,Japan,Izu Is-Japan,34.724,139.394,746,Stratovolcano,Historical,2,true,T,,,1,,,,,,,,,,,,284010
+3343,1790,11,,Kilauea,United States,Hawaiian Is,19.421,-155.287,1222,Shield volcano,Historical,4,true,P,5405,5405,4,,,,,,,,,,,,332010
+932,1792,5,21,Unzendake,Japan,Kyushu-Japan,32.761,130.299,1483,Complex volcano,Historical,2,true,"W,A",,15000,4,,707,,,,6200,,,4,568,1515,282100
+1345,1794,6,15,Vesuvius,Italy,Italy,40.821,14.426,1281,Complex volcano,Historical,3,true,"M,L,T,G",400,400,3,,,,,,,,,3,,,211020
+7535,1797,,,Aira,Japan,Kyushu-Japan,31.577,130.659,1117,Stratovolcano,Historical,2,true,"T,W",,,,,,,,,,,,,577,,282080
+1355,1800,,,Kyejo,Tanzania,Africa-E,-9.229,33.792,2176,Stratovolcano,Historical,2,true,L,,,3,,,,,,,,,3,,,222170
+3304,1800,,,St. Helens,United States,US-Washington,46.2,-122.18,2549,Stratovolcano,Historical,5,true,I,,,3,,,,,,,,,,,,321050
+4492,1800,,,Hualalai,United States,Hawaiian Is,19.692,-155.87,2523,Shield volcano,Historical,0,true,L,2,2,1,,,,,,,,,,,,332040
+4454,1800,10,8,Guntur,Indonesia,Java,-7.143,107.841,2251,Complex volcano,Historical,,true,M,,,3,,,,,,,,,,,,263130
+706,1800,10,30,Mayon,Philippines,Luzon-Philippines,13.257,123.685,2462,Stratovolcano,Historical,2,true,,,,1,,,,,,,,,,,,273030
+1246,1801,8,14,Chokaisan,Japan,Honshu-Japan,39.099,140.049,2236,Stratovolcano,Historical,2,true,T,8,8,1,,,,,,,,,,,,283220
+1146,1803,7,4,Asamayama,Japan,Honshu-Japan,36.406,138.523,2568,Complex volcano,Historical,2,true,,,,1,,,,,,,,,,,,283110
+1147,1803,11,7,Asamayama,Japan,Honshu-Japan,36.406,138.523,2568,Complex volcano,Historical,2,true,T,,,1,,,,,,,,,,,,283110
+4488,1804,,,Shikotsu,Japan,Hokkaido-Japan,42.688,141.38,1320,Caldera,Historical,3,true,,,,3,,,,,,,,,,,,285040
+24,1805,8,11,Vesuvius,Italy,Italy,40.821,14.426,1281,Complex volcano,Historical,2,true,,4,4,1,,,,,,,,,,,,211020
+4346,1808,5,1,Sao Jorge,Portugal,Azores,38.65,-28.08,1053,Fissure vent,Historical,1,true,L,9,9,1,,,,,,,,,,,,382030
+4197,1812,4,27,Soufriere St. Vincent,St. Vincent & the Grenadines,W Indies,13.33,-61.18,1220,Stratovolcano,Historical,4,true,"T, m",56,56,2,,,,,,,,,1,,,360150
+580,1812,8,6,Awu,Indonesia,Sangihe Is-Indonesia,3.689,125.447,1318,Stratovolcano,Historical,3,true,"P,M",953,953,3,,,,,,,,,,,,267040
+1405,1813,5,,Vesuvius,Italy,Italy,40.821,14.426,1281,Complex volcano,Historical,2,true,,,,,,,,,,,,,,3221,,211020
+707,1814,2,1,Mayon,Philippines,Luzon-Philippines,13.257,123.685,2462,Stratovolcano,Historical,4,true,"P,M,E",1200,1200,4,,,,,,,,,3,,,273030
+367,1815,4,10,Tambora,Indonesia,Lesser Sunda Is,-8.25,118,2850,Stratovolcano,Historical,7,true,"P,W,A,I",11000,60000,4,,,,,,,,,4,613,,264040
+4478,1816,7,5,Asosan,Japan,Kyushu-Japan,32.885,131.085,1592,Caldera,Historical,2,true,T,1,1,1,,,,,,,,,,,,282110
+298,1817,,,Raung,Indonesia,Java,-8.119,114.056,3260,Stratovolcano,Historical,4,true,,,,1,,,,,,,,,,,,263340
+333,1817,1,24,Ijen,Indonesia,Java,-8.058,114.242,2769,Stratovolcano,Historical,2,true,M,,,2,,,,,90,90,,,,,,263350
+3477,1818,2,5,Colima,Mexico,Mexico,19.514,-103.62,3850,Stratovolcano,Historical,4,true,,,,1,,,,,,,,,,,,341040
+4582,1819,,,Asuncion,United States,Mariana Is-C Pacific,19.671,145.406,857,Stratovolcano,Historical,,true,,,,,,,,,,,,,,623,,284150
+5044,1820,3,1,Westdahl,United States,Aleutian Is,54.516,-164.65,1563,Stratovolcano,Historical,2,true,,,,,,,,,,,,,,631,6650,311340
+482,1820,6,11,Banda Api,Pacific Ocean,Banda Sea,-4.523,129.881,596,Caldera,Historical,2,true,,,,1,,,,,,,,,,,,265090
+2695,1822,3,9,Toya,Japan,Hokkaido-Japan,42.544,140.839,733,Stratovolcano,Historical,4,true,P,50,50,1,53,53,,,,,,,,,,285030
+2521,1822,10,8,Galunggung,Indonesia,Java,-7.25,108.058,2168,Stratovolcano,Historical,5,true,"P,M",4011,4011,4,,,,,,,,,3,,,263140
+69,1822,12,27,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,3,true,,100,100,2,,,,,,,,,3,,,263250
+3344,1823,2,,Kilauea,United States,Hawaiian Is,19.421,-155.287,1222,Shield volcano,Historical,0,true,L,,,1,,,,,,,,,,,,332010
+4444,1825,,,Balbi,Papua New Guinea,Bougainville-SW Paci,-5.916,155.001,2715,Stratovolcano,Holocene,,true,P,,,3,,,,,,,,,,,,255010
+3164,1825,3,21,Shishaldin,United States,Aleutian Is,54.756,-163.97,2857,Stratovolcano,Historical,3,true,,,,,,,,,,,,,,654,,311360
+990,1826,10,,Asosan,Japan,Kyushu-Japan,32.885,131.085,1592,Caldera,Historical,2,true,T,,,3,,,,,,,,,,,,282110
+2571,1826,10,11,Dieng Volcanic Complex,Indonesia,Java,-7.2,109.879,2565,Complex volcano,Historical,2,true,,,,2,,,,,,,,,,,,263200
+132,1826,10,13,Kelud,Indonesia,Java,-7.935,112.314,1730,Stratovolcano,Historical,4,true,M,,,1,65,65,,,,,,,3,,,263280
+2882,1827,6,27,Avachinsky,Russia,Kamchatka,53.256,158.836,2717,Stratovolcano,Historical,2,true,,,,,,,,,,,,,,663,6651,300100
+4515,1827,8,9,Avachinsky,Russia,Kamchatka,53.256,158.836,2717,Stratovolcano,Historical,2,true,,,,,,,,,,,,,,,,300100
+4455,1829,,,Guntur,Indonesia,Java,-7.143,107.841,2251,Complex volcano,Historical,2,true,,,,3,,,,,,,,,,,,263130
+6,1832,11,1,Etna,Italy,Italy,37.748,14.999,3357,Stratovolcano,Historical,2,true,L,,,2,,,,,,,,,,,,211060
+71,1832,12,25,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,2,true,,32,32,1,,,,,,,,,,,,263250
+4451,1833,11,24,Kaba,Indonesia,Sumatra,-3.522,102.615,1940,Stratovolcano,Historical,2,true,M,126,126,3,,,,,,,,,,,,261220
+3688,1835,1,20,Cosiguina,Nicaragua,Nicaragua,12.98,-87.57,872,Stratovolcano,Historical,5,true,"G,I",,,1,,,,,,,,,,,,344010
+5605,1835,11,1,Banda Api,Pacific Ocean,Banda Sea,-4.523,129.881,596,Caldera,Historical,,true,,,,3,,,,,,,,,2,,1787,265090
+4905,1837,9,,Peuet Sague,Indonesia,Sumatra,4.903,96.289,2785,Complex volcano,Historical,,true,,,,,,,,,,,,,,706,6050,261030
+627,1838,2,26,Gamalama,Indonesia,Halmahera-Indonesia,0.81,127.332,1714,Stratovolcano,Historical,2,true,T,4,4,1,,,,,,,,,,,,268060
+4078,1839,2,12,Unnamed,Chile,Chile-Is,-33.62,-76.83,-642,Submarine volcano,Uncertain,2,true,,,,,,,,,,,,,,711,,
+4445,1840,,,Savo,Solomon Is.,Solomon Is-SW Pacifi,-9.13,159.82,485,Stratovolcano,Historical,3,true,P,100,100,3,,,,,,,,,,,,255070
+4446,1840,,,Tinakula,Solomon Is.,Santa Cruz Is-SW Pac,-10.386,165.804,796,Stratovolcano,Historical,3,true,P,,,3,,,,,,,,,,,,256010
+629,1840,2,2,Gamalama,Indonesia,Halmahera-Indonesia,0.81,127.332,1714,Stratovolcano,Historical,3,true,,,,,,,,,,500,,,2,718,,268060
+3347,1840,5,30,Kilauea,United States,Hawaiian Is,19.421,-155.287,1222,Shield volcano,Historical,0,true,,,,,,,,,,,,,1,714,,332010
+6265,1840,7,2,Ararat,Turkey,Turkey,39.7,44.3,5165,Stratovolcano,Holocene,3,true,P,1900,1900,4,,,,,,,,,,,,213040
+821,1841,4,,Kuchinoerabujima,Japan,Ryukyu Is,30.443,130.217,657,Stratovolcano,Historical,2,true,T,,,,,,,,,,,,2,,,282050
+4172,1843,2,8,Liamuiga,St. Kitts & Nevis,W Indies,17.37,-62.8,1156,Stratovolcano,Radiocarbon,0,true,,,,,,,,,,,,,,730,,360030
+4187,1843,2,17,Soufriere Guadeloupe,Guadeloupe,W Indies,16.044,-61.664,1467,Stratovolcano,Historical,,true,,,,,,,,,,,,,,731,,360060
+261,1843,8,,Lamongan,Indonesia,Java,-7.981,113.341,1641,Stratovolcano,Historical,2,true,,4,4,1,,,,,,,,,,,,263320
+44,1843,11,25,Etna,Italy,Italy,37.748,14.999,3357,Stratovolcano,Historical,2,true,L,59,59,2,,,,,,,,,,,,211060
+489,1845,2,8,Soputan,Indonesia,Sulawesi-Indonesia,1.112,124.737,1785,Stratovolcano,Historical,2,true,,,118,3,,,,,,,,,2,741,1865,266030
+3833,1845,2,19,"Ruiz, Nevado del",Colombia,Colombia,4.892,-75.324,5279,Stratovolcano,Historical,3,true,M,1000,1000,3,,,,,,,,,,,1867,351020
+4253,1845,9,2,Hekla,Iceland,Iceland-S,63.983,-19.666,1490,Stratovolcano,Historical,4,true,,,,,,,,,,,,,1,,,372070
+6268,1846,5,7,Taupo,New Zealand,New Zealand,-38.781,175.893,760,Caldera,Radiocarbon,,false,m,63,63,2,,,,,,,,,,,,241070
+2496,1846,5,27,Tangkuban Parahu,Indonesia,Java,-6.77,107.6,2084,Stratovolcano,Historical,2,true,,,,1,,,,,,,,,,,,263090
+4487,1846,11,18,Esan,Japan,Hokkaido-Japan,41.805,141.166,618,Stratovolcano,Historical,1,true,M,,,3,,,,,,,,,,,,285011
+4383,1847,4,9,Fogo,Cape Verde,Cape Verde Is,14.95,-24.35,2829,Stratovolcano,Historical,2,true,S,,,1,,,,,,,,,,,,384010
+2572,1847,12,4,Dieng Volcanic Complex,Indonesia,Java,-7.2,109.879,2565,Complex volcano,Historical,2,true,,,,2,,,,,,,,,,,,263200
+133,1848,5,16,Kelud,Indonesia,Java,-7.935,112.314,1730,Stratovolcano,Historical,3,true,M,22,22,1,,,,,800,800,,,,,,263280
+5,1850,,,Rabaul,Papua New Guinea,New Britain-SW Pac,-4.246,152.194,688,Pyroclastic shield,Historical,2,true,T,,,3,,,,,,,,,,,,252140
+37,1853,6,24,Niuafo'ou,Tonga,Tonga-SW Pacific,-15.6,-175.63,260,Shield volcano,Historical,0,true,L,25,25,1,,,,,,,,,,,,243110
+712,1853,7,13,Mayon,Philippines,Luzon-Philippines,13.257,123.685,2462,Stratovolcano,Historical,3,true,P,34,34,1,,,,,,,,,,,,273030
+787,1853,10,29,Unnamed,Taiwan,Taiwan-E of,24,121.83,0,Submarine volcano,Historical,2,true,,,,,,,,,,,,,,809,,281030
+994,1854,2,,Asosan,Japan,Kyushu-Japan,32.885,131.085,1592,Caldera,Historical,2,true,,3,3,1,,,,,,,,,,,,282110
+3060,1854,2,18,Sheveluch,Russia,Kamchatka,56.653,161.36,3283,Stratovolcano,Historical,5,true,,,,,,,,,,,,,1,,,300270
+2840,1854,6,27,Alaid,Russia,Kuril Is,50.861,155.565,2285,Stratovolcano,Historical,3,true,,,,,,,,,,,,,,821,,290390
+581,1856,3,2,Awu,Indonesia,Sangihe Is-Indonesia,3.689,125.447,1318,Stratovolcano,Historical,3,true,P,2806,2806,4,,,,,,,,,3,859,1995,267040
+5884,1856,7,26,Shishaldin,United States,Aleutian Is,54.756,-163.97,2857,Stratovolcano,Historical,,true,,,,,,,,,,,,,,862,,311360
+2679,1856,9,25,Hokkaido-Komagatake,Japan,Hokkaido-Japan,42.063,140.677,1131,Stratovolcano,Historical,4,true,"P,T",25,25,1,,,,,,,,,,,,285020
+4906,1857,4,17,Umboi,Papua New Guinea,New Guinea-NE of,-5.592,147.892,1335,Complex volcano,Holocene,,false,,,,2,,,,,,,,,2,869,6125,251060
+714,1858,1,,Mayon,Philippines,Luzon-Philippines,13.257,123.685,2462,Stratovolcano,Historical,2,true,P,,,1,,,,,,,,,,,,273030
+6484,1858,4,23,Midagahara,Japan,Honshu-Japan,36.571,137.59,2621,Stratovolcano,Historical,,false,m,,,3,,,,,,,,,,,10184,283080
+6485,1858,7,3,Midagahara,Japan,Honshu-Japan,36.571,137.59,2621,Stratovolcano,Historical,,false,m,,,3,,,,,,,,,,,,283080
+6645,1860,,,Grimsvotn,Iceland,Iceland-NE,64.416,-17.316,1719,Caldera,Historical,,false,m,1,1,1,,,,,,,,,,,,373010
+159,1860,4,,Semeru,Indonesia,Java,-8.108,112.922,3657,Stratovolcano,Historical,2,true,,,,,,,,,,,,,,,,263300
+3559,1860,8,18,Fuego,Guatemala,Guatemala,14.473,-90.88,3763,Stratovolcano,Historical,2,true,,,,,,,,,,,,,1,,,342090
+4283,1861,5,,Grimsvotn,Iceland,Iceland-NE,64.416,-17.316,1719,Caldera,Historical,2,true,,,,,,,,,,,,,1,,,373010
+1342,1861,5,7,Dubbi,Eritrea,Africa-NE,13.579,41.809,1625,Stratovolcano,Historical,3,true,P,106,106,3,,,,,,,,,3,,2049,221100
+666,1861,12,29,Kie Besi,Indonesia,Halmahera-Indonesia,0.32,127.4,1357,Stratovolcano,Historical,4,true,"P,I",326,326,3,47,47,,,,,,,,,,268070
+5624,1863,8,17,Yasur,Vanuatu,Vanuatu-SW Pacific,-19.532,169.447,361,Stratovolcano,Historical,,true,,,,3,,,,,,,,,,929,6150,257100
+135,1864,1,4,Kelud,Indonesia,Java,-7.935,112.314,1730,Stratovolcano,Historical,2,true,M,54,54,2,,,,,,,,,,,,263280
+1650,1866,2,20,Santorini,Greece,Greece,36.404,25.396,367,Shield volcano,Historical,2,true,T,1,1,1,,,,,,,,,,,,212040
+2065,1866,9,12,Ofu-Olosega,United States,Samoa-SW Pacific,-14.175,-169.618,639,Shield volcano,Historical,2,true,,,,,,,,,,,,,,958,,244010
+1232,1867,10,21,Zaozan [Zaosan],Japan,Honshu-Japan,38.144,140.44,1841,Complex volcano,Historical,2,true,M,3,3,1,,,,,,,,,,,,283190
+3423,1868,4,3,Mauna Loa,United States,Hawaiian Is,19.475,-155.608,4170,Shield volcano,Historical,2,true,"W,M",,77,2,,,,,37,,,,2,971,2125,332020
+4907,1868,9,5,Etna,Italy,Italy,37.748,14.999,3357,Stratovolcano,Historical,,true,,,,,,,,,,,,,,3451,7967,211060
+410,1869,7,7,Lewotobi,Indonesia,Lesser Sunda Is,-8.542,122.775,1703,Stratovolcano,Historical,2,true,,2,2,1,,,,,,,,,,,,264180
+269,1869,8,,Lamongan,Indonesia,Java,-7.981,113.341,1641,Stratovolcano,Historical,2,true,"T,A",8,8,1,,,,,,,,,,,,263320
+439,1870,,,Iliwerung,Indonesia,Lesser Sunda Is,-8.532,123.573,583,Complex volcano,Historical,3,true,,,,1,,,,,,,,,,,,264250
+4448,1870,,,Ambae,Vanuatu,Vanuatu-SW Pacific,-15.389,167.835,1496,Shield volcano,Historical,2,true,M,100,100,3,,,,,,,,,3,,,257030
+530,1870,8,,Ruang,Indonesia,Sangihe Is-Indonesia,2.3,125.37,725,Stratovolcano,Historical,2,true,,,,1,,,,,40,40,,,,,,267010
+533,1871,3,3,Ruang,Indonesia,Sangihe Is-Indonesia,2.3,125.37,725,Stratovolcano,Historical,2,true,W,,400,3,,,,,,75,,,2,1022,,267010
+679,1871,4,30,Camiguin,Philippines,Mindanao-Philippines,9.203,124.673,1552,Stratovolcano,Historical,2,true,,,,1,,,,,,,,,3,1020,2179,271080
+643,1871,8,7,Gamalama,Indonesia,Halmahera-Indonesia,0.81,127.332,1714,Stratovolcano,Historical,2,true,T,1,1,1,1,1,,,,,,,,,,268060
+716,1871,12,8,Mayon,Philippines,Luzon-Philippines,13.257,123.685,2462,Stratovolcano,Historical,3,true,P,3,3,1,,,,,,,,,,,,273030
+2818,1872,,,Sinarka,Russia,Kuril Is,48.873,154.182,911,Stratovolcano,Historical,4,true,P,,,3,,,,,,,,,,,,290290
+81,1872,4,15,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,4,true,T,30,30,1,,,,,50,50,,,,,,263250
+6328,1872,4,17,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,4,true,P,170,170,3,,,,,,,,,,,,263250
+29,1872,4,24,Vesuvius,Italy,Italy,40.821,14.426,1281,Complex volcano,Historical,3,true,"L,G",9,9,1,11,11,,,,,,,,,,211020
+82,1872,11,3,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,4,true,"P,T",200,200,3,,,,,,,,,3,,,263250
+995,1872,12,,Asosan,Japan,Kyushu-Japan,32.885,131.085,1592,Caldera,Historical,3,true,T,4,4,1,,,,,,,,,,,,282110
+6244,1873,,,Vesuvius,Italy,Italy,40.821,14.426,1281,Complex volcano,Historical,,true,"G,T",9,9,1,,,,,,,,,,,,211020
+677,1873,1,16,Ragang,Philippines,Mindanao-Philippines,7.691,124.507,2790,Stratovolcano,Historical,2,true,,,,1,,,,,,,,,,,,271060
+2582,1874,7,3,Miyakejima,Japan,Izu Is-Japan,34.094,139.526,775,Stratovolcano,Historical,3,true,T,1,1,1,,,,,45,45,,,,,,284040
+756,1874,7,19,Taal,Philippines,Luzon-Philippines,14.011,120.998,311,Stratovolcano,Historical,2,true,,,,1,,,,,,,,,,,,273070
+6427,1875,,,Mayon,Philippines,Luzon-Philippines,13.257,123.685,2462,Stratovolcano,Historical,,true,m,1500,1500,4,,,,,,,,,,,,273030
+136,1875,1,29,Kelud,Indonesia,Java,-7.935,112.314,1730,Stratovolcano,Historical,,false,m,,,1,30,30,,,,,,,2,,,263280
+4305,1875,3,29,Askja,Iceland,Iceland-NE,65.033,-16.783,1080,Stratovolcano,Historical,5,true,,,,,,,,,,,,,1,,,373060
+3432,1877,2,14,Mauna Loa,United States,Hawaiian Is,19.475,-155.608,4170,Shield volcano,Historical,0,true,,,,,,,,,,,,,,1068,10023,332020
+3944,1877,6,25,Cotopaxi,Ecuador,Ecuador,-0.677,-78.436,5911,Stratovolcano,Historical,4,true,M,340,340,3,,,,,,,,,,,,352050
+4513,1878,1,10,Yasur,Vanuatu,Vanuatu-SW Pacific,-19.532,169.447,361,Stratovolcano,Historical,3,true,,,,,,,,,,,,,1,1086,,257100
+16,1878,2,4,Rabaul,Papua New Guinea,New Britain-SW Pac,-4.246,152.194,688,Pyroclastic shield,Historical,3,true,T,1,1,1,,,,,,,,,,1095,6195,252140
+5664,1878,2,11,Yasur,Vanuatu,Vanuatu-SW Pacific,-19.532,169.447,361,Stratovolcano,Historical,,true,,,,,,,,,,,,,,1096,6625,257100
+4522,1878,8,29,Okmok,United States,Aleutian Is,53.43,-168.13,1073,Shield volcano,Historical,2,true,,,,,,,,,,,,,,1109,6198,311290
+1440,1879,2,4,Stromboli,Italy,Italy,38.789,15.213,924,Stratovolcano,Historical,2,true,,,,,,,,,,,,,,5480,,211040
+3,1883,3,,Karthala,Comoros,Indian O-W,-11.75,43.38,2361,Shield volcano,Historical,2,true,L,,,3,,,,,,,,,3,,,233010
+2429,1883,8,27,Krakatau,Indonesia,Indonesia,-6.101,105.423,285,Caldera,Historical,6,true,"W,P,I",2000,36417,4,,,,,,,,,3,1142,,262000
+3268,1883,10,6,Augustine,United States,Alaska-SW,59.363,-153.435,1218,Lava dome,Historical,4,true,,8,8,1,,,,,,,,,1,1143,,313010
+5264,1883,10,10,Krakatau,Indonesia,Indonesia,-6.101,105.423,285,Caldera,Historical,,true,,,,,,,,,,,,,,1144,,262000
+2190,1883,12,,Bagana,Papua New Guinea,Bougainville-SW Paci,-6.137,155.196,1855,Lava cone,Historical,3,true,T,,,2,,,,,,,,,,,,255020
+5285,1884,2,,Krakatau,Indonesia,Indonesia,-6.101,105.423,285,Caldera,Historical,,true,,,,,,,,,,,,,,1145,,262000
+167,1885,4,18,Semeru,Indonesia,Java,-8.108,112.922,3657,Stratovolcano,Historical,2,true,A,74,74,2,,,,,,,,,,,,263300
+3846,1885,5,25,Purace,Colombia,Colombia,2.32,-76.4,4650,Stratovolcano,Historical,3,true,,,,2,,,,,,,,,2,,2347,351060
+3965,1886,1,11,Tungurahua,Ecuador,Ecuador,-1.467,-78.442,5023,Stratovolcano,Historical,4,true,P,2,2,1,,,,,,,,,,,,352080
+1343,1886,6,10,Okataina,New Zealand,New Zealand,-38.157,176.507,1111,Lava dome,Historical,5,true,T,153,153,3,,,,,,,,,,5777,,241050
+33,1886,8,31,Niuafo'ou,Tonga,Tonga-SW Pacific,-15.6,-175.63,260,Shield volcano,Historical,4,true,,,,1,,,,,,,,,,,,243110
+724,1887,3,9,Mayon,Philippines,Luzon-Philippines,13.257,123.685,2462,Stratovolcano,Historical,3,true,T,15,15,1,,,,,,,,,1,,,273030
+4,1888,3,13,Ritter Island,Papua New Guinea,New Guinea-NE of,-5.519,148.115,75,Stratovolcano,Historical,2,true,W,,,4,,,,,,,,,3,1175,,251070
+1211,1888,7,15,Bandaisan,Japan,Honshu-Japan,37.601,140.072,1816,Stratovolcano,Historical,4,true,"A,P",461,461,3,70,70,,,,,,,2,,,283160
+569,1889,9,6,Banua Wuhu,Indonesia,Sangihe Is-Indonesia,3.138,125.491,-5,Submarine volcano,Historical,2,true,,,,,,,,,,,,,2,1181,6309,267030
+4443,1890,,,Victory,Papua New Guinea,New Guinea,-9.2,149.072,1832,Stratovolcano,Historical,2,true,P,,,3,,,,,,,,,,,,253030
+669,1890,6,29,Kie Besi,Indonesia,Halmahera-Indonesia,0.32,127.4,1357,Stratovolcano,Historical,2,true,,,,,,,,,,,,,3,,,268070
+4450,1892,5,21,Sorikmarapi,Indonesia,Sumatra,0.686,99.539,2145,Stratovolcano,Historical,2,true,M,180,180,3,,,,,,,,,,,,261120
+584,1892,6,7,Awu,Indonesia,Sangihe Is-Indonesia,3.689,125.447,1318,Stratovolcano,Historical,3,true,"P,M",1532,1532,4,,,,,,,,,3,1197,,267040
+6664,1892,8,30,Tofua,Tonga,Tonga-SW Pacific,-19.75,-175.07,515,Caldera,Historical,2,true,,,,,,,,,,,,,,5608,,243060
+6125,1893,1,7,Calbuco,Chile,Chile-S,-41.33,-72.618,1974,Stratovolcano,Historical,4,true,,,,,,,,,,,,,1,,,358020
+1215,1893,6,7,Azumayama,Japan,Honshu-Japan,37.735,140.244,1949,Stratovolcano,Historical,2,true,T,2,2,1,,,,,,,,,,,,283180
+2250,1894,10,,Ambrym,Vanuatu,Vanuatu-SW Pacific,-16.25,168.12,1334,Pyroclastic shield,Historical,3,true,"T,L",10,10,1,,,,,,,,,,,,257040
+1353,1895,,,Dakataua,Papua New Guinea,New Britain-SW Pac,-5.046,150.1,408,Caldera,Anthropology,2,true,?,,,1,,,,,,,,,1,,,252040
+176,1895,5,22,Semeru,Indonesia,Java,-8.108,112.922,3657,Stratovolcano,Historical,2,true,M,80,80,2,,,,,,,,,1,,,263300
+35,1895,6,17,Karkar,Papua New Guinea,New Guinea-NE of,-4.647,145.976,1839,Stratovolcano,Historical,2,true,"I,M",1,21,1,,,,,,,,,,,,251030
+4472,1895,10,16,Kirishimayama,Japan,Kyushu-Japan,31.934,130.862,1700,Shield volcano,Historical,2,true,T,4,4,1,,,,,,,,,,,,282090
+4473,1896,3,15,Kirishimayama,Japan,Kyushu-Japan,31.934,130.862,1700,Shield volcano,Historical,2,true,T,1,1,1,1,1,,,,,,,,,,282090
+6684,1897,3,26,Tinakula,Solomon Is.,Santa Cruz Is-SW Pac,-10.386,165.804,796,Stratovolcano,Historical,2,true,W,,,,,,,,,,,,1,5629,,256010
+730,1897,5,23,Mayon,Philippines,Luzon-Philippines,13.257,123.685,2462,Stratovolcano,Historical,3,true,"P,T,M",350,350,3,,,,,,,,,,,,273030
+19,1899,,,Manam,Papua New Guinea,New Guinea-NE of,-4.08,145.037,1807,Stratovolcano,Historical,2,true,,2,2,1,,,,,,,,,,,,251020
+3855,1899,11,13,Dona Juana,Colombia,Colombia,1.5,-76.936,4137,Stratovolcano,Historical,4,true,P,55,55,2,,,,,,,,,,,,351070
+4965,1900,,,Bora-Bericha-Tullu Moye,Ethiopia,Africa-NE,8.211,39.081,2345,Pumice cone,Anthropology,,true,,,,,,,,,,,,,,,,221250
+1158,1900,1,22,Asamayama,Japan,Honshu-Japan,36.406,138.523,2568,Complex volcano,Historical,2,true,,25,25,1,,,,,,,,,,,,283110
+4474,1900,2,16,Kirishimayama,Japan,Kyushu-Japan,31.934,130.862,1700,Shield volcano,Historical,2,true,,2,2,1,3,3,,,,,,,,,,282090
+1213,1900,7,17,Adatarayama,Japan,Honshu-Japan,37.647,140.281,1728,Stratovolcano,Historical,2,true,T,72,72,2,10,10,,,,,,,,,,283170
+137,1901,5,22,Kelud,Indonesia,Java,-7.935,112.314,1730,Stratovolcano,Historical,3,true,,,,2,,,,,,,,,,,,263280
+5064,1901,8,9,East Epi,Vanuatu,Vanuatu-SW Pacific,-16.68,168.389,833,Stratovolcano,Historical,,true,W,,,1,,,,,,,,,2,1280,2595,257060
+4707,1902,5,5,Pelee,Martinique,W Indies,14.809,-61.166,1372,Stratovolcano,Historical,4,true,"W,M",23,23,1,,,,,,,,,,2881,,360120
+4199,1902,5,7,Soufriere St. Vincent,St. Vincent & the Grenadines,W Indies,13.33,-61.18,1220,Stratovolcano,Historical,4,true,P,1680,1680,4,,,,,,,,,1,2873,,360150
+4193,1902,5,8,Pelee,Martinique,W Indies,14.809,-61.166,1372,Stratovolcano,Historical,4,true,P,28000,28000,4,,,,,,,,,,1288,,360120
+4805,1902,5,20,Pelee,Martinique,W Indies,14.809,-61.166,1372,Stratovolcano,Historical,4,true,,,,,,,,,,20,,,1,2433,,360120
+7564,1902,6,6,Pelee,Martinique,W Indies,14.809,-61.166,1372,Stratovolcano,Historical,4,true,"W,P",,,,,,,,,,,,,5696,,360120
+7565,1902,7,10,Pelee,Martinique,W Indies,14.809,-61.166,1372,Stratovolcano,Historical,4,true,"P,W",,,,,,,,,,,,,5697,,360120
+2608,1902,8,7,Izu-Torishima,Japan,Izu Is-Japan,30.484,140.303,394,Stratovolcano,Historical,3,true,,125,125,3,,,,,,,,,,,,284090
+4508,1902,8,30,Pelee,Martinique,W Indies,14.809,-61.166,1372,Stratovolcano,Historical,4,true,P,1500,1500,4,,,,,,,,,,1291,,360120
+3521,1902,10,25,Santa Maria,Guatemala,Guatemala,14.757,-91.552,3745,Stratovolcano,Historical,6,true,"T,G",2500,10000,4,,,,,,,,,2,,,342030
+87,1902,12,,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,2,true,P,16,16,1,45,45,,,,,,,,,,263250
+6267,1903,,,Karthala,Comoros,Indian O-W,-11.75,43.38,2361,Shield volcano,Historical,,false,G,17,17,1,,,,,,,,,,,,233010
+27,1903,8,30,Okataina,New Zealand,New Zealand,-38.157,176.507,1111,Lava dome,Historical,1,true,T,4,4,1,,,,,,,,,,,,241050
+7581,1904,1,30,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,2,true,P,16,16,1,45,45,,,,,,,,,,263250
+15,1904,2,25,Karthala,Comoros,Indian O-W,-11.75,43.38,2361,Shield volcano,Historical,2,true,L,1,1,1,,,,,,,,,1,,,233010
+12,1905,3,10,Vesuvius,Italy,Italy,40.821,14.426,1281,Complex volcano,Historical,2,true,T,1,1,1,1,1,,,,,,,,,,211020
+2068,1905,8,4,Savaii,Samoa,Samoa-SW Pacific,-13.612,-172.525,1858,Shield volcano,Historical,2,true,,,,,,,,,,,,,3,1326,,244040
+1344,1906,4,4,Vesuvius,Italy,Italy,40.821,14.426,1281,Complex volcano,Historical,3,true,"T,L",350,350,3,300,300,,,,,,,,3413,,211020
+7529,1906,11,28,Savaii,Samoa,Samoa-SW Pacific,-13.612,-172.525,1858,Shield volcano,Historical,2,true,W,,,,,,,,,,,,,1346,,244040
+7530,1907,6,8,Savaii,Samoa,Samoa-SW Pacific,-13.612,-172.525,1858,Shield volcano,Historical,2,true,W,,,,,,,,,,,,,1356,,244040
+7531,1907,6,19,Savaii,Samoa,Samoa-SW Pacific,-13.612,-172.525,1858,Shield volcano,Historical,2,true,W,,,,,,,,,,,,,1357,,244040
+7532,1907,6,27,Savaii,Samoa,Samoa-SW Pacific,-13.612,-172.525,1858,Shield volcano,Historical,2,true,W,,,,,,,,,,,,,1358,,244040
+2029,1907,7,,Unnamed,Tonga,Tonga-SW Pacific,-21.338,-175.65,-68,Submarine volcano,Historical,0,true,,,,,,,,,,,,,,1365,10011,243010
+7533,1907,7,9,Savaii,Samoa,Samoa-SW Pacific,-13.612,-172.525,1858,Shield volcano,Historical,2,true,W,,,,,,,,,,,,,1359,,244040
+7534,1907,7,25,Savaii,Samoa,Samoa-SW Pacific,-13.612,-172.525,1858,Shield volcano,Historical,2,true,W,,,,,,,,,,,,,1360,,244040
+11,1907,8,4,Alayta,Ethiopia,Africa-NE,12.888,40.573,1496,Shield volcano,Historical,2,true,,,,1,,,,,,,,,,,,221112
+411,1907,9,28,Lewotobi,Indonesia,Lesser Sunda Is,-8.542,122.775,1703,Stratovolcano,Historical,2,true,,1,1,1,,,,,,,,,,,,264180
+4984,1907,10,6,Savaii,Samoa,Samoa-SW Pacific,-13.612,-172.525,1858,Shield volcano,Historical,,true,,,,,,,,,,,,,3,1363,,244040
+1713,1909,4,28,Cameroon,Cameroon,Africa-W,4.203,9.17,4095,Stratovolcano,Historical,2,true,,,,,,,,,,,,,,,8158,224010
+191,1909,8,29,Semeru,Indonesia,Java,-8.108,112.922,3657,Stratovolcano,Historical,2,true,m,221,221,3,,,,,,,,,1,,,263300
+6269,1910,3,20,Taupo,New Zealand,New Zealand,-38.781,175.893,760,Caldera,Radiocarbon,,false,m,1,1,1,,,,,,,,,,,,241070
+2696,1910,7,25,Toya,Japan,Hokkaido-Japan,42.544,140.839,733,Stratovolcano,Historical,2,true,M,1,1,1,,,,,,,,,,,,285030
+761,1911,1,30,Taal,Philippines,Luzon-Philippines,14.011,120.998,311,Stratovolcano,Historical,3,true,"P,W",1335,1335,4,199,199,,,543,543,,,3,1392,8391,273070
+4481,1911,5,8,Asamayama,Japan,Honshu-Japan,36.406,138.523,2568,Complex volcano,Historical,2,true,T,1,1,1,2,2,,,60,60,,,,,,283110
+4482,1911,8,15,Asamayama,Japan,Honshu-Japan,36.406,138.523,2568,Complex volcano,Historical,2,true,T,2,2,1,36,36,,,,,,,,,,283110
+4807,1911,11,3,Piparo,Trinidad,Trinidad,10,-61,140,Mud volcano,Historical,,true,,,,,,,,,,,,,,1400,,
+193,1911,11,8,Semeru,Indonesia,Java,-8.108,112.922,3657,Stratovolcano,Historical,3,true,,,,,,,,,,,,,1,,,263300
+3248,1912,9,6,Novarupta,United States,Alaska Peninsula,58.266,-155.159,841,Caldera,Historical,6,true,T,2,2,1,,,,,,,,,,,,312180
+34,1912,12,3,Nyamulagira,"Congo, DRC",Africa-C,-1.408,29.2,3058,Shield volcano,Historical,3,true,L,20,20,1,,,,,,,,,,,,223020
+3479,1913,1,20,Colima,Mexico,Mexico,19.514,-103.62,3850,Stratovolcano,Historical,4,true,"P,m",13,13,1,,,,,,,,,,,,341040
+585,1913,3,14,Awu,Indonesia,Sangihe Is-Indonesia,3.689,125.447,1318,Stratovolcano,Historical,2,true,,,138,3,,,,,,,,,2,1407,2973,267040
+6504,1913,5,29,Asamayama,Japan,Honshu-Japan,36.406,138.523,2568,Complex volcano,Historical,1,true,T,1,1,1,1,1,,,,,,,,,,283110
+195,1913,6,23,Semeru,Indonesia,Java,-8.108,112.922,3657,Stratovolcano,Historical,2,true,,,,,,,,,,,,,1,,,263300
+2251,1913,12,6,Ambrym,Vanuatu,Vanuatu-SW Pacific,-16.25,168.12,1334,Pyroclastic shield,Historical,3,true,T,21,21,1,,,,,,,,,3,,,257040
+1354,1914,,,Witori,Papua New Guinea,New Britain-SW Pac,-5.575,150.516,724,Caldera,Historical,3,true,I,,,1,,,,,,,,,,,,252080
+6304,1914,,,Ambae,Vanuatu,Vanuatu-SW Pacific,-15.389,167.835,1496,Shield volcano,Historical,,true,L,100,100,2,,,,,,,,,,,,257030
+867,1914,1,12,Aira,Japan,Kyushu-Japan,31.577,130.659,1117,Stratovolcano,Historical,4,true,"I,S,A,T",28,63,2,,112,,,2148,2268,0.04,19,3,1412,2994,282080
+32,1914,9,10,Whakaari/White Island,New Zealand,New Zealand,-37.52,177.18,294,Stratovolcano,Historical,,false,A,11,11,1,,,,,,,,,,,,241040
+2594,1915,6,19,Myojinsho,Japan,Izu Is-Japan,31.888,139.918,11,Submarine volcano,Historical,0,true,W,,,,,,,,,,,,,5972,,284070
+3966,1916,3,3,Tungurahua,Ecuador,Ecuador,-1.467,-78.442,5023,Stratovolcano,Historical,4,true,,,,,,,,,,,,,,,,352080
+4743,1916,7,3,Stromboli,Italy,Italy,38.789,15.213,924,Stratovolcano,Historical,3,true,,,,,,,,,,,,,1,3147,,211040
+1666,1917,1,1,"Lengai, Ol Doinyo",Tanzania,Africa-E,-2.764,35.914,2962,Stratovolcano,Historical,3,true,,,,,,,,,,,,,1,,,222120
+4160,1917,4,,Calbuco,Chile,Chile-S,-41.33,-72.618,1974,Stratovolcano,Historical,3,true,,,,,,,,,,,,,,,,358020
+18,1917,4,1,Okataina,New Zealand,New Zealand,-38.157,176.507,1111,Lava dome,Historical,1,true,T,2,2,1,3,3,,,,,,,,,,241050
+3664,1917,6,7,San Salvador,El Salvador,El Salvador,13.734,-89.294,1893,Stratovolcano,Historical,3,true,"S,L",325,325,3,,,,,,,,,,,6877,343050
+4784,1918,7,18,Banua Wuhu,Indonesia,Sangihe Is-Indonesia,3.138,125.491,-5,Submarine volcano,Historical,3,true,,,,,,,,,,,,,,1454,,267030
+4238,1918,10,12,Katla,Iceland,Iceland-S,63.633,-19.083,1490,Subglacial volcano,Historical,4,true,,,,,,,,,,,,,1,1452,,372030
+5544,1919,2,19,Popocatepetl,Mexico,Mexico,19.023,-98.622,5393,Stratovolcano,Historical,1,true,A,,,2,,,,,,,,,,,,341090
+4864,1919,4,3,Banua Wuhu,Indonesia,Sangihe Is-Indonesia,3.138,125.491,-5,Submarine volcano,Historical,3,true,,,,,,,,,,,,,1,3511,,267030
+138,1919,5,19,Kelud,Indonesia,Java,-7.935,112.314,1730,Stratovolcano,Historical,4,true,M,5110,5110,4,,,,,9000,9000,,,,,,263280
+25,1919,5,22,Stromboli,Italy,Italy,38.789,15.213,924,Stratovolcano,Historical,3,true,T,4,4,1,,,,,10,10,,,1,1476,,211040
+6509,1919,7,6,Nasudake,Japan,Honshu-Japan,37.125,139.963,1915,Stratovolcano,Historical,,false,G,2,2,1,,,,,,,,,,,,283150
+3443,1919,9,29,Mauna Loa,United States,Hawaiian Is,19.475,-155.608,4170,Shield volcano,Historical,0,true,,,,,,,,,,,,,,1478,,332020
+92,1920,7,25,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,2,true,P,35,35,1,,,,,,,,,,,,263250
+3651,1920,10,29,Izalco,El Salvador,El Salvador,13.813,-89.633,1950,Stratovolcano,Historical,3,true,P,,,1,,,,,,,,,,,,343030
+6510,1921,11,26,Nasudake,Japan,Honshu-Japan,37.125,139.963,1915,Stratovolcano,Historical,,false,G,1,1,1,,,,,,,,,,,,283150
+7444,1923,3,2,"Cendres, Ile des",Vietnam,SE Asia,10.158,109.014,-20,Submarine volcanoes,Historical,2,true,L,,,,,,,,,,,,1,5720,10435,275060
+6325,1923,6,,Tangkuban Parahu,Indonesia,Java,-6.77,107.6,2084,Stratovolcano,Historical,,false,G,3,3,1,,,,,,,,,,,,263090
+4475,1923,7,1,Kirishimayama,Japan,Kyushu-Japan,31.934,130.862,1700,Shield volcano,Historical,2,true,,1,1,1,,,,,,,,,,,,282090
+3372,1924,5,10,Kilauea,United States,Hawaiian Is,19.421,-155.287,1222,Shield volcano,Historical,2,true,T,1,1,1,,,,,,,,,,,,332010
+2504,1924,12,18,Papandayan,Indonesia,Java,-7.32,107.73,2665,Stratovolcano,Historical,1,true,G,1,1,1,,,,,,,,,,,,263100
+42,1926,1,23,Santorini,Greece,Greece,36.404,25.396,367,Shield volcano,Historical,2,true,S,48,48,1,,,,,,,,,,,,212040
+2740,1926,5,24,Tokachidake,Japan,Hokkaido-Japan,43.418,142.686,2077,Stratovolcano,Historical,3,true,"M,T",144,144,3,207,207,,,5080,5080,,,,,,285050
+7544,1926,9,8,Tokachidake,Japan,Hokkaido-Japan,43.418,142.686,2077,Stratovolcano,Historical,3,true,,,,,,,2,2,,,,,,,,285050
+5565,1927,9,5,Esjufjoll,Iceland,Iceland-SE,64.25,-16.583,1620,Stratovolcano,Historical,1,true,M,1,1,1,,,,,,,,,,,,374020
+732,1928,1,,Mayon,Philippines,Luzon-Philippines,13.257,123.685,2462,Stratovolcano,Historical,3,true,P,,,1,,,,,,,,,,,,273030
+2431,1928,3,26,Krakatau,Indonesia,Indonesia,-6.101,105.423,285,Caldera,Historical,2,true,,,,,,,,,,,,,,1593,,262000
+2573,1928,5,13,Dieng Volcanic Complex,Indonesia,Java,-7.2,109.879,2565,Complex volcano,Historical,2,true,T,40,40,1,,,,,,,,,,,,263200
+394,1928,8,4,Paluweh,Indonesia,Lesser Sunda Is,-8.32,121.708,875,Stratovolcano,Historical,3,true,"W,T",98,226,3,,200,,,,,,,2,1607,,264150
+28,1928,11,8,Etna,Italy,Italy,37.748,14.999,3357,Stratovolcano,Historical,1,true,L,5,5,1,,,,,,,,,,,,211060
+4161,1929,1,6,Calbuco,Chile,Chile-S,-41.33,-72.618,1974,Stratovolcano,Historical,3,true,,,,,,,,,,,,,,,,358020
+2686,1929,6,17,Hokkaido-Komagatake,Japan,Hokkaido-Japan,42.063,140.677,1131,Stratovolcano,Historical,4,true,T,2,2,1,4,4,,,1915,1915,,,,,,285020
+1581,1929,8,2,Etna,Italy,Italy,37.748,14.999,3357,Stratovolcano,Historical,1,true,T,2,2,1,,,,,,,,,,,,211060
+3523,1929,11,2,Santa Maria,Guatemala,Guatemala,14.757,-91.552,3745,Stratovolcano,Historical,3,true,"P,M",200,200,3,,,,,,,,,,,,342030
+2433,1930,3,17,Krakatau,Indonesia,Indonesia,-6.101,105.423,285,Caldera,Historical,2,true,,,,,,,,,,,,,,1624,,262000
+4483,1930,8,20,Asamayama,Japan,Honshu-Japan,36.406,138.523,2568,Complex volcano,Historical,3,true,T,6,6,1,,,,,,,,,,,,283110
+26,1930,9,11,Stromboli,Italy,Italy,38.789,15.213,924,Stratovolcano,Historical,3,true,"P,W,T",5,6,1,20,20,,,,,,,2,4218,,211040
+94,1930,12,18,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,3,true,"P,M",1369,1369,4,,,,,1109,1109,,,3,,,263250
+4484,1931,8,20,Asamayama,Japan,Honshu-Japan,36.406,138.523,2568,Complex volcano,Historical,3,true,,3,3,1,,,,,,,,,,,,283110
+3562,1932,1,21,Fuego,Guatemala,Guatemala,14.473,-90.88,3763,Stratovolcano,Historical,4,true,,,,1,,,,,,,,,,,,342090
+6329,1932,2,,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,,false,m,,,1,,,,,,,,,,,,263250
+1190,1932,10,1,Kusatsu-Shiranesan,Japan,Honshu-Japan,36.618,138.528,2165,Stratovolcano,Historical,3,true,M,2,2,1,7,7,,,,,,,,,,283120
+2822,1933,1,8,Kharimkotan,Russia,Kuril Is,49.12,154.508,1145,Stratovolcano,Historical,5,true,W,,2,1,,,,,,,,,,1657,,290300
+6468,1933,5,10,Hakoneyama,Japan,Honshu-Japan,35.233,139.021,1438,Complex volcano,Radiocarbon,,false,G,1,1,1,,,,,,,,,,,,283020
+823,1933,12,24,Kuchinoerabujima,Japan,Ryukyu Is,30.443,130.217,657,Stratovolcano,Historical,4,true,T,8,8,1,26,26,,,,,,,,,,282050
+697,1933,12,25,Bulusan,Philippines,Luzon-Philippines,12.769,124.056,1535,Stratovolcano,Historical,2,true,,,9,1,,,,,,,,,3,1666,,273010
+6568,1934,,,Hood,United States,US-Oregon,45.374,-121.695,3426,Stratovolcano,Historical,,false,G,1,1,1,,,,,,,,,,,,322010
+1163,1936,7,29,Asamayama,Japan,Honshu-Japan,36.406,138.523,2568,Complex volcano,Historical,3,true,"P,T",2,2,1,,,,,,,,,,,,283110
+7526,1936,8,14,Dona Juana,Colombia,Colombia,1.5,-76.936,4137,Stratovolcano,Historical,,false,"A,F",18,18,1,,,,,,,,,,,,351070
+4505,1937,2,9,Llaima,Chile,Chile-C,-38.692,-71.729,3125,Stratovolcano,Historical,2,true,F,3,3,1,,,,,,,,,1,,,357110
+1346,1937,5,29,Rabaul,Papua New Guinea,New Britain-SW Pac,-4.246,152.194,688,Pyroclastic shield,Historical,4,true,"P,T,W,I",507,507,3,,,,,,,,,1,1698,10010,252140
+1682,1938,1,28,Nyamulagira,"Congo, DRC",Africa-C,-1.408,29.2,3058,Shield volcano,Historical,1,true,,,,,,,,,,,,,1,3638,,223020
+6511,1938,5,9,Bandaisan,Japan,Honshu-Japan,37.601,140.072,1816,Stratovolcano,Historical,,false,m,2,2,1,,,,,,,,,,,,283160
+733,1938,6,5,Mayon,Philippines,Luzon-Philippines,13.257,123.685,2462,Stratovolcano,Historical,2,true,,,,1,,,,,,,,,,,,273030
+6505,1938,7,16,Asamayama,Japan,Honshu-Japan,36.406,138.523,2568,Complex volcano,Historical,1,true,T,,,1,,,,,,,,,,,,283110
+7224,1939,7,24,Kick 'em Jenny,Netherlands,W Indies,12.3,-61.64,-185,Submarine volcano,Historical,1,true,T,,,,,,,,,,,,,5694,,360160
+2609,1939,8,17,Izu-Torishima,Japan,Izu Is-Japan,30.484,140.303,394,Stratovolcano,Historical,2,true,,2,2,1,,,,,,,,,,,,284090
+2574,1939,10,13,Dieng Volcanic Complex,Indonesia,Java,-7.2,109.879,2565,Complex volcano,Historical,1,true,T,10,10,1,,,,,,,,,1,,,263200
+552,1940,6,20,Karangetang,Indonesia,Sangihe Is-Indonesia,2.781,125.407,1797,Stratovolcano,Historical,2,true,,1,1,1,2,2,,,,,,,,,,267020
+2583,1940,7,12,Miyakejima,Japan,Izu Is-Japan,34.094,139.526,775,Stratovolcano,Historical,2,true,L,11,11,1,20,20,,,24,24,,,,,,284040
+1668,1940,7,24,"Lengai, Ol Doinyo",Tanzania,Africa-E,-2.764,35.914,2962,Stratovolcano,Historical,2,true,,,,,,,,,,,,,1,,,222120
+4485,1941,7,13,Asamayama,Japan,Honshu-Japan,36.406,138.523,2568,Complex volcano,Historical,2,true,T,1,1,1,1,1,,,,,,,,,,283110
+196,1941,9,21,Semeru,Indonesia,Java,-8.108,112.922,3657,Stratovolcano,Historical,2,true,,,,,,,,,,,,,1,,,263300
+4493,1943,2,20,Michoacan-Guanajuato,Mexico,Mexico,19.85,-101.75,3860,Cinder cone,Historical,4,true,"E,I",3,103,1,,,,,,,,,,,,341060
+4033,1943,4,13,"Azul, Cerro",Ecuador,Galapagos,-0.92,-91.408,1640,Shield volcano,Historical,3,true,T,1,1,1,,,,,,,,,,,,353060
+39,1944,3,27,Vesuvius,Italy,Italy,40.821,14.426,1281,Complex volcano,Historical,3,true,"T,L,I",27,27,1,,,,,,,,,,,,211020
+3105,1944,6,10,Cleveland,United States,Aleutian Is,52.825,-169.944,1730,Stratovolcano,Historical,3,true,T,1,1,1,,,,,,,,,,,,311240
+7546,1944,7,11,Toya,Japan,Hokkaido-Japan,42.544,140.839,733,Stratovolcano,Historical,,true,P,1,1,1,,,,,,,,,,,,285030
+1476,1944,8,20,Stromboli,Italy,Italy,38.789,15.213,924,Stratovolcano,Historical,2,true,W,,,,,,,,,1,,,1,4227,,211040
+6547,1944,8,26,Toya,Japan,Hokkaido-Japan,42.544,140.839,733,Stratovolcano,Historical,2,true,G,1,1,1,,,,,1,1,,,,,,285030
+45,1944,12,4,Dieng Volcanic Complex,Indonesia,Java,-7.2,109.879,2565,Complex volcano,Historical,2,true,T,117,117,3,250,250,,,,,,,,,,263200
+2697,1944,12,28,Toya,Japan,Hokkaido-Japan,42.544,140.839,733,Stratovolcano,Historical,2,true,T,1,1,1,,,,,,,,,,,,285030
+874,1946,1,,Aira,Japan,Kyushu-Japan,31.577,130.659,1117,Stratovolcano,Historical,2,true,,1,1,1,,,,,,,,,,,,282080
+198,1946,2,,Semeru,Indonesia,Java,-8.108,112.922,3657,Stratovolcano,Historical,2,true,F,6,6,1,,,,,81,81,,,2,,,263300
+199,1946,10,29,Semeru,Indonesia,Java,-8.108,112.922,3657,Stratovolcano,Historical,2,true,,,,,,,,,,,,,1,,,263300
+7044,1946,11,13,Sarychev Peak,Russia,Kuril Is,48.092,153.2,1496,Stratovolcano,Historical,4,true,,,,,,,,,,,,,,1769,,290240
+735,1947,1,7,Mayon,Philippines,Luzon-Philippines,13.257,123.685,2462,Stratovolcano,Historical,2,true,,,,1,,,,,,,,,,,,273030
+1166,1947,8,14,Asamayama,Japan,Honshu-Japan,36.406,138.523,2568,Complex volcano,Historical,2,true,,11,11,1,,,,,,,,,,,,283110
+6508,1947,9,16,Akagisan,Japan,Honshu-Japan,36.56,139.193,1828,Stratovolcano,Historical,,false,m,699,699,3,,,,,,,,,,,,283130
+4510,1947,11,2,Hekla,Iceland,Iceland-S,63.983,-19.666,1490,Stratovolcano,Historical,4,true,L,1,1,1,,,,,,,,,,,,372070
+441,1948,4,7,Iliwerung,Indonesia,Lesser Sunda Is,-8.532,123.573,583,Complex volcano,Historical,2,true,,,,,,,,,,,,,2,,,264250
+4139,1949,1,1,Villarrica,Chile,Chile-C,-39.42,-71.93,2847,Stratovolcano,Historical,3,true,M,54,54,2,,,,,,,,,2,,,357120
+3851,1949,5,26,Purace,Colombia,Colombia,2.32,-76.4,4650,Stratovolcano,Historical,2,true,T,17,17,1,,,,,,,,,,,,351060
+6425,1949,6,,Camiguin,Philippines,Mindanao-Philippines,9.203,124.673,1552,Stratovolcano,Historical,3,true,P,2,2,1,,,,,,,,,,,,271080
+200,1950,8,28,Semeru,Indonesia,Java,-8.108,112.922,3657,Stratovolcano,Historical,1,true,P,6,6,1,,,,,,,,,,,,263300
+680,1950,9,15,Camiguin,Philippines,Mindanao-Philippines,9.203,124.673,1552,Stratovolcano,Historical,3,true,P,68,68,2,,,,,,,,,,,,271080
+1168,1950,9,23,Asamayama,Japan,Honshu-Japan,36.406,138.523,2568,Complex volcano,Historical,2,true,T,1,1,1,1,1,,,,,,,,,,283110
+2208,1951,,,Kavachi,Solomon Is.,Solomon Is-SW Pacifi,-8.991,157.979,-20,Submarine volcano,Historical,2,true,,,,,,,,,,,,,,1816,,255060
+2188,1951,1,21,Lamington,Papua New Guinea,New Guinea,-8.95,148.15,1680,Stratovolcano,Historical,4,true,P,2942,2942,4,,,,,,,,,,,,253010
+4824,1951,8,3,Cosiguina,Nicaragua,Nicaragua,12.98,-87.57,872,Stratovolcano,Historical,,true,,,,,,,,,,,,,3,3383,3974,344010
+140,1951,8,31,Kelud,Indonesia,Java,-7.935,112.314,1730,Stratovolcano,Historical,4,true,,7,7,1,,,,,,,,,,,,263280
+6469,1951,11,5,Hakoneyama,Japan,Honshu-Japan,35.233,139.021,1438,Complex volcano,Radiocarbon,,false,G,2,2,1,,,,,,,,,,,,283020
+6426,1951,12,4,Camiguin,Philippines,Mindanao-Philippines,9.203,124.673,1552,Stratovolcano,Historical,3,true,P,500,500,3,,,1500,1500,,,,,,,,271080
+4465,1952,,,Ambalatungan Group,Philippines,Luzon-Philippines,17.32,121.1,2329,Compound volcano,Fumarolic,1,true,,12,12,1,,,,,,,,,,,,273088
+6470,1952,3,27,Hakoneyama,Japan,Honshu-Japan,35.233,139.021,1438,Complex volcano,Radiocarbon,,false,G,1,1,1,,,,,,,,,,,,283020
+4850,1952,9,16,Myojinsho,Japan,Izu Is-Japan,31.888,139.918,11,Submarine volcano,Historical,2,true,,,,,,,,,,,,,,1824,,284070
+7574,1952,9,17,Myojinsho,Japan,Izu Is-Japan,31.888,139.918,11,Submarine volcano,Historical,2,true,,,,,,,,,,,,,,5928,,284070
+4851,1952,9,23,Myojinsho,Japan,Izu Is-Japan,31.888,139.918,11,Submarine volcano,Historical,2,true,,,,,,,,,,,,,,1825,,284070
+4852,1952,9,24,Myojinsho,Japan,Izu Is-Japan,31.888,139.918,11,Submarine volcano,Historical,2,true,P,31,31,1,,,,,,,,,1,1826,,284070
+4853,1952,9,26,Myojinsho,Japan,Izu Is-Japan,31.888,139.918,11,Submarine volcano,Historical,2,true,,,,,,,,,,,,,,1827,,284070
+4518,1953,3,11,Myojinsho,Japan,Izu Is-Japan,31.888,139.918,11,Submarine volcano,Historical,2,true,,,,,,,,,,,,,,1833,,284070
+6044,1953,3,25,Myojinsho,Japan,Izu Is-Japan,31.888,139.918,11,Submarine volcano,Historical,2,true,,,,,,,,,,,,,,5566,,284070
+1012,1953,4,27,Asosan,Japan,Kyushu-Japan,32.885,131.085,1592,Caldera,Historical,2,true,T,6,6,1,,,,,,,,,,,,282110
+450,1953,6,,Sirung,Indonesia,Lesser Sunda Is,-8.497,124.131,1347,Complex volcano,Historical,0,true,,5,5,1,1,1,,,,,,,,,,264270
+2071,1953,6,27,St. Andrew Strait,Papua New Guinea,Admiralty Is-SW Paci,-2.38,147.35,270,Complex volcano,Historical,0,true,,,,,,,,,,,,,1,1838,,250010
+6471,1953,7,26,Hakoneyama,Japan,Honshu-Japan,35.233,139.021,1438,Complex volcano,Radiocarbon,,false,A,10,10,1,,,,,,,,,,,,283020
+1315,1953,10,5,Izu-Oshima,Japan,Izu Is-Japan,34.724,139.394,746,Stratovolcano,Historical,1,true,,1,1,1,,,,,,,,,,,,284010
+6270,1953,12,24,Ruapehu,New Zealand,New Zealand,-39.28,175.57,2797,Stratovolcano,Historical,,false,m,151,151,3,,,,,,,,,,,,241100
+4461,1954,,,Camiguin,Philippines,Mindanao-Philippines,9.203,124.673,1552,Stratovolcano,Historical,,true,m,2,2,1,,,,,,,,,,,,271080
+100,1954,1,18,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,2,true,P,64,64,2,57,57,,,144,144,,,2,,,263250
+4844,1954,2,,Stromboli,Italy,Italy,38.789,15.213,924,Stratovolcano,Historical,,true,W,,,,,,,,,,,,1,3395,,211040
+6486,1954,7,21,Midagahara,Japan,Honshu-Japan,36.571,137.59,2621,Stratovolcano,Historical,,false,G,1,1,1,,,,,,,,,,,,283080
+38,1954,8,3,Bam,Papua New Guinea,New Guinea-NE of,-3.613,144.818,685,Stratovolcano,Historical,2,true,I,,25,1,,,,,,,,,,,,251010
+4150,1955,7,26,Carran-Los Venados,Chile,Chile-C,-40.35,-72.07,1114,Pyroclastic cone,Historical,4,true,G,2,2,1,,,,,,,,,,,,357140
+878,1955,10,13,Aira,Japan,Kyushu-Japan,31.577,130.659,1117,Stratovolcano,Historical,3,true,,,,1,,,,,,,,,,,,282080
+2952,1956,3,30,Bezymianny,Russia,Kamchatka,55.972,160.595,2882,Stratovolcano,Historical,5,true,,,,,,,,,,,,,,1856,,300250
+3117,1957,3,11,Vsevidof,United States,Aleutian Is,53.13,-168.693,2149,Stratovolcano,Historical,2,true,,,,,,,,,,,,,,,4116,311270
+6445,1957,7,,Unzendake,Japan,Kyushu-Japan,32.761,130.299,1483,Complex volcano,Historical,,true,m,13,13,1,,,,,,,,,,,,282100
+1019,1957,10,,Asosan,Japan,Kyushu-Japan,32.885,131.085,1592,Caldera,Historical,2,true,T,12,12,1,,,,,,,,,,,,282110
+1318,1957,10,13,Izu-Oshima,Japan,Izu Is-Japan,34.724,139.394,746,Stratovolcano,Historical,2,true,T,1,1,1,53,53,,,,,,,,,,284010
+525,1958,7,12,Mahawu,Indonesia,Sulawesi-Indonesia,1.352,124.865,1299,Stratovolcano,Historical,2,true,M,1,1,1,10,10,,,,,,,,,,266110
+6549,1958,7,21,Taisetsuzan,Japan,Hokkaido-Japan,43.664,142.854,2291,Stratovolcano,Tephrochronology,,false,G,2,2,1,,,,,,,,,,,,285060
+5644,1958,10,7,Kuwae,Vanuatu,Vanuatu-SW Pacific,-16.83,168.523,-2,Caldera,Historical,2,true,,,,,,,,,,,,,,1882,,257070
+4153,1960,5,25,Puyehue-Cordon Caulle,Chile,Chile-C,-40.59,-72.117,2236,Stratovolcano,Holocene,3,true,,,,,,,,,,,,,,1902,4227,357150
+6124,1961,1,25,Calbuco,Chile,Chile-S,-41.33,-72.618,1974,Stratovolcano,Historical,3,true,,,,,,,,,,,,,,,,358020
+6487,1961,4,23,Midagahara,Japan,Honshu-Japan,36.571,137.59,2621,Stratovolcano,Historical,,false,G,1,1,1,,,,,,,,,,,,283080
+104,1961,5,8,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,3,true,P,6,6,1,6,6,,,,,,,2,,,263250
+6550,1961,6,18,Taisetsuzan,Japan,Hokkaido-Japan,43.664,142.854,2291,Stratovolcano,Tephrochronology,,false,G,2,2,1,,,,,,,,,,,,285060
+1176,1961,8,18,Asamayama,Japan,Honshu-Japan,36.406,138.523,2568,Complex volcano,Historical,2,true,T,1,1,1,,,,,,,,,,,,283110
+2746,1962,6,29,Tokachidake,Japan,Hokkaido-Japan,43.418,142.686,2077,Stratovolcano,Historical,3,true,T,5,5,1,11,11,,,,,,,,,,285050
+6344,1962,10,,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,,false,m,2,2,1,5,5,,,,,,,,,,263250
+657,1962,12,31,Gamalama,Indonesia,Halmahera-Indonesia,0.81,127.332,1714,Stratovolcano,Historical,2,true,,5,5,1,5,5,,,,,,,,,,268060
+6607,1963,3,17,Irazu,Costa Rica,Costa Rica,9.979,-83.852,3436,Stratovolcano,Historical,3,true,T,15,15,1,,,,,,,,,,,,345060
+351,1963,3,18,Agung,Indonesia,Lesser Sunda Is,-8.343,115.508,2997,Stratovolcano,Historical,5,true,"P,T,M,A",1028,1028,4,624,624,,,,,,,,1942,,264020
+201,1963,5,5,Semeru,Indonesia,Java,-8.108,112.922,3657,Stratovolcano,Historical,2,true,T,1,1,1,,,,,,,,,,,,263300
+353,1963,5,16,Agung,Indonesia,Lesser Sunda Is,-8.343,115.508,2997,Stratovolcano,Historical,3,true,,120,120,2,,,,,,,,,,,4292,264020
+4506,1963,5,21,Villarrica,Chile,Chile-C,-39.42,-71.93,2847,Stratovolcano,Historical,2,true,M,,,1,,,,,,,,,,,,357120
+345,1963,9,5,Batur,Indonesia,Lesser Sunda Is,-8.24,115.378,1711,Caldera,Historical,2,true,,2,2,1,,,,,,,,,,,,264010
+3569,1963,9,28,Fuego,Guatemala,Guatemala,14.473,-90.88,3763,Stratovolcano,Historical,3,true,M,7,7,1,,,,,,,,,,,,342090
+3821,1963,12,10,Irazu,Costa Rica,Costa Rica,9.979,-83.852,3436,Stratovolcano,Historical,3,true,"M,T",40,40,1,,,,,400,400,,,2,,,345060
+395,1964,1,1,Paluweh,Indonesia,Lesser Sunda Is,-8.32,121.708,875,Stratovolcano,Historical,2,true,,1,1,1,3,3,,,,,,,,,,264150
+4140,1964,3,3,Villarrica,Chile,Chile-C,-39.42,-71.93,2847,Stratovolcano,Historical,2,true,M,25,25,1,,,,,,,,,,,,357120
+4457,1964,12,13,Dieng Volcanic Complex,Indonesia,Java,-7.2,109.879,2565,Complex volcano,Historical,1,true,,114,114,3,,,,,,,,,,,,263200
+762,1965,9,28,Taal,Philippines,Luzon-Philippines,14.011,120.998,311,Stratovolcano,Historical,4,true,"P,W",355,355,3,,,,,,,,,1,1977,,273070
+4205,1965,10,24,Kick 'em Jenny,Netherlands,W Indies,12.3,-61.64,-185,Submarine volcano,Historical,0,true,,,,,,,,,,,,,,5695,,360160
+2234,1966,1,13,Tinakula,Solomon Is.,Santa Cruz Is-SW Pac,-10.386,165.804,796,Stratovolcano,Historical,3,true,,,,,,,,,,,,,,5478,,256010
+141,1966,4,26,Kelud,Indonesia,Java,-7.935,112.314,1730,Stratovolcano,Historical,4,true,"M,m,P",215,215,3,86,86,78,78,,,,,,,,263280
+589,1966,8,12,Awu,Indonesia,Sangihe Is-Indonesia,3.689,125.447,1318,Stratovolcano,Historical,4,true,"P,M,I",39,39,1,1000,1000,,,,,,,,,,267040
+1671,1966,8,14,"Lengai, Ol Doinyo",Tanzania,Africa-E,-2.764,35.914,2962,Stratovolcano,Historical,4,true,,,,,,,,,,,,,1,,,222120
+3766,1966,11,6,Rincon de la Vieja,Costa Rica,Costa Rica,10.83,-85.324,1916,Complex volcano,Historical,3,true,"P,T,G",,,,,,,,,,,,1,,,345020
+1672,1967,7,8,"Lengai, Ol Doinyo",Tanzania,Africa-E,-2.764,35.914,2962,Stratovolcano,Historical,3,true,,,,,,,,,,,,,1,,,222120
+202,1967,8,31,Semeru,Indonesia,Java,-8.108,112.922,3657,Stratovolcano,Historical,3,true,M,3,3,1,,,,,,,,,1,,,263300
+7548,1967,11,4,Midagahara,Japan,Honshu-Japan,36.571,137.59,2621,Stratovolcano,Historical,,false,G,2,2,1,,,,,,,,,,,,283080
+4412,1967,12,4,Deception Island,Antarctica,Antarctica,-62.957,-60.637,602,Caldera,Historical,3,true,,,,,,,,,,,,,,1992,,390030
+736,1968,4,21,Mayon,Philippines,Luzon-Philippines,13.257,123.685,2462,Stratovolcano,Historical,3,true,"M,P",6,6,1,,,,,,,,,,,,273030
+4499,1968,7,29,Arenal,Costa Rica,Costa Rica,10.463,-84.703,1670,Stratovolcano,Historical,3,true,"P,T",80,80,2,,,,,,,,,1,,,345033
+105,1969,1,7,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,2,true,P,3,3,1,,,,,,,,,,,,263250
+389,1969,1,28,Iya,Indonesia,Lesser Sunda Is,-8.891,121.641,618,Stratovolcano,Historical,3,true,"T,m",2,2,1,10,10,,,287,287,,,,,,264110
+777,1969,3,21,Didicas,Philippines,Luzon-N of,19.077,122.202,228,Compound volcano,Historical,2,true,W,,3,1,,,,,,,,,,2872,,274020
+6525,1969,8,26,Naruko,Japan,Honshu-Japan,38.729,140.734,470,Caldera,Historical,,false,G,1,1,1,,,,,,,,,,,,283200
+21,1970,3,2,Campi Flegrei,Italy,Italy,40.827,14.139,458,Caldera,Historical,,false,S,3,3,1,,,,,,,,,1,,,211010
+4254,1970,5,5,Hekla,Iceland,Iceland-S,63.983,-19.666,1490,Stratovolcano,Historical,3,true,,,,,,,,,,,,,1,,,372070
+4507,1971,8,12,"Hudson, Cerro",Chile,Chile-S,-45.9,-72.97,1905,Stratovolcano,Historical,3,true,M,5,3,1,,,,,,,,,,,,358057
+2235,1971,9,6,Tinakula,Solomon Is.,Santa Cruz Is-SW Pac,-10.386,165.804,796,Stratovolcano,Historical,2,true,,,,,,,,,,,,,,2043,,256010
+3573,1971,9,14,Fuego,Guatemala,Guatemala,14.473,-90.88,3763,Stratovolcano,Historical,3,true,"M,T",10,10,1,,,,,,,,,,,,342090
+4371,1971,10,28,La Palma,Spain,Canary Is,28.57,-17.83,2426,Stratovolcano,Historical,2,true,,,,1,,,,,,,,,1,,,383010
+4141,1971,10,29,Villarrica,Chile,Chile-C,-39.42,-71.93,2847,Stratovolcano,Historical,2,true,M,15,15,1,,,,,,,,,,,,357120
+6506,1971,12,27,Kusatsu-Shiranesan,Japan,Honshu-Japan,36.618,138.528,2165,Stratovolcano,Historical,,false,G,6,6,1,,,,,,,,,,,,283120
+22,1972,8,,"Fournaise, Piton de la",Reunion,Indian O-W,-21.244,55.708,2632,Shield volcano,Historical,2,true,I,3,3,1,,,,,,,,,,,,233020
+6472,1972,10,2,Hakoneyama,Japan,Honshu-Japan,35.233,139.021,1438,Complex volcano,Radiocarbon,,false,,2,2,1,,,,,,,,,,,,283020
+4704,1972,10,9,Ritter Island,Papua New Guinea,New Guinea-NE of,-5.519,148.115,75,Stratovolcano,Historical,1,true,,,,,,,,,,,,,,2054,,251070
+397,1973,1,,Paluweh,Indonesia,Lesser Sunda Is,-8.32,121.708,875,Stratovolcano,Historical,3,true,,,,,,,,,,,,,1,,,264150
+4509,1973,1,27,Vestmannaeyjar,Iceland,Iceland-S,63.416,-20.266,283,Submarine volcano,Historical,3,true,G,1,1,1,,,,,300,300,,,,,,372010
+6224,1973,4,5,"Hudson, Cerro",Chile,Chile-S,-45.9,-72.97,1905,Stratovolcano,Historical,,true,M,2,2,1,,,,,,,,,1,,,358057
+445,1973,12,,Iliwerung,Indonesia,Lesser Sunda Is,-8.532,123.573,583,Complex volcano,Historical,2,true,W,,2,1,,,,,,,,,,5761,,264250
+561,1974,2,11,Karangetang,Indonesia,Sangihe Is-Indonesia,2.781,125.407,1797,Stratovolcano,Historical,3,true,A,4,4,1,,,,,,,,,,,,267020
+4470,1974,6,17,Aira,Japan,Kyushu-Japan,31.577,130.659,1117,Stratovolcano,Historical,3,true,M,3,3,1,,,,,,,,,,,,282080
+1100,1974,7,28,Niigata-Yakeyama,Japan,Honshu-Japan,36.921,138.036,2400,Lava dome,Historical,2,true,T,3,3,1,,,,,,,,,,,,283090
+4471,1974,8,9,Aira,Japan,Kyushu-Japan,31.577,130.659,1117,Stratovolcano,Historical,3,true,M,5,5,1,,,,,,,,,,,,282080
+3574,1974,10,10,Fuego,Guatemala,Guatemala,14.473,-90.88,3763,Stratovolcano,Historical,4,true,"T,M",,,1,,,,,,,,,2,,,342090
+4683,1974,10,17,Ritter Island,Papua New Guinea,New Guinea-NE of,-5.519,148.115,75,Stratovolcano,Historical,1,true,,,,,,,,,,,,,,2069,,251070
+6345,1974,10,22,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,2,true,M,9,9,1,,,,,6,6,,,,,,263250
+2367,1975,1,,Marapi,Indonesia,Sumatra,-0.38,100.474,2885,Complex volcano,Historical,2,true,M,80,80,2,,,,,,,,,3,,,261140
+4500,1975,6,17,Arenal,Costa Rica,Costa Rica,10.463,-84.703,1670,Stratovolcano,Historical,3,true,,2,2,1,,,,,,,,,,,,345033
+3407,1975,11,29,Kilauea,United States,Hawaiian Is,19.421,-155.287,1222,Shield volcano,Historical,0,true,W,,2,1,,,,,,,,4,2,2080,4704,332010
+6507,1976,8,3,Kusatsu-Shiranesan,Japan,Honshu-Japan,36.618,138.528,2165,Stratovolcano,Historical,,false,G,3,3,1,,,,,,,,,,,,283120
+4504,1976,8,12,Sangay,Ecuador,Ecuador,-2.005,-78.341,5286,Stratovolcano,Historical,3,true,T,2,2,1,4,4,,,,,,,,,,352090
+205,1976,8,31,Semeru,Indonesia,Java,-8.108,112.922,3657,Stratovolcano,Historical,2,true,M,119,119,3,,,,,,,,,,,,263300
+562,1976,9,15,Karangetang,Indonesia,Sangihe Is-Indonesia,2.781,125.407,1797,Stratovolcano,Historical,2,true,"P,L",1,1,1,1,1,,,24,24,,,,,,267020
+6346,1976,11,25,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,2,true,M,29,29,1,,,,,306,306,,,,,,263250
+7,1977,1,10,Nyiragongo,"Congo, DRC",Africa-C,-1.52,29.25,3470,Stratovolcano,Historical,1,true,L,,,2,,,,,,,,,3,,,223030
+1731,1977,4,5,Karthala,Comoros,Indian O-W,-11.75,43.38,2361,Shield volcano,Historical,1,true,L,1,1,1,,,,,293,293,,,1,,,233010
+4319,1977,4,27,Krafla,Iceland,Iceland-NE,65.715,-16.728,800,Caldera,Historical,1,true,,,,,,,,,,,,,1,,,373080
+3046,1977,8,2,Klyuchevskoy,Russia,Kamchatka,56.056,160.642,4754,Stratovolcano,Historical,3,true,T,1,1,1,,,,,,,,,,,,300260
+6548,1977,8,7,Toya,Japan,Hokkaido-Japan,42.544,140.839,733,Stratovolcano,Historical,3,true,I,3,3,1,,,,,,,,,,,,285030
+6326,1978,,,Tangkuban Parahu,Indonesia,Java,-6.77,107.6,2084,Stratovolcano,Historical,,false,I,3,3,1,,,,,,,,,,,,263090
+7580,1978,,,Dieng Volcanic Complex,Indonesia,Java,-7.2,109.879,2565,Complex volcano,Historical,,false,I,3,3,1,,,,,,,,,,,,263200
+698,1978,7,29,Bulusan,Philippines,Luzon-Philippines,12.769,124.056,1535,Stratovolcano,Historical,2,true,,,,,,,,,,,,,1,,,273010
+4495,1978,9,2,Santa Maria,Guatemala,Guatemala,14.757,-91.552,3745,Stratovolcano,Historical,3,true,M,1,1,1,,,,,,,,,,,,342030
+204,1978,9,19,Semeru,Indonesia,Java,-8.108,112.922,3657,Stratovolcano,Historical,3,true,M,12,12,1,,,,,,,,,,,,263300
+2699,1978,10,24,Toya,Japan,Hokkaido-Japan,42.544,140.839,733,Stratovolcano,Historical,3,true,m,3,3,1,2,2,,,,,,,,,,285030
+49,1979,2,20,Dieng Volcanic Complex,Indonesia,Java,-7.2,109.879,2565,Complex volcano,Historical,1,true,G,149,149,3,,,,,,,,,,,,263200
+20,1979,3,8,Karkar,Papua New Guinea,New Guinea-NE of,-4.647,145.976,1839,Stratovolcano,Historical,2,true,P,2,2,1,,,,,,,,,,,,251030
+4202,1979,4,13,Soufriere St. Vincent,St. Vincent & the Grenadines,W Indies,13.33,-61.18,1220,Stratovolcano,Historical,3,true,"T,P",2,2,1,,,,,,,,,,,,360150
+7578,1979,4,30,Marapi,Indonesia,Sumatra,-0.38,100.474,2885,Complex volcano,Historical,2,true,M,80,80,2,,,,,,,,,,,,261140
+4603,1979,7,18,Iliwerung,Indonesia,Lesser Sunda Is,-8.532,123.573,583,Complex volcano,Historical,,false,W,,1239,4,,32,,,,,,,3,2115,,264250
+4479,1979,9,6,Asosan,Japan,Kyushu-Japan,32.885,131.085,1592,Caldera,Historical,2,true,T,3,3,1,11,11,,,,,,,,,,282110
+30,1979,9,12,Etna,Italy,Italy,37.748,14.999,3357,Stratovolcano,Historical,3,true,T,9,9,1,23,23,,,,,,,,,,211060
+3314,1980,5,18,St. Helens,United States,US-Washington,46.2,-122.18,2549,Stratovolcano,Historical,5,true,"P,M,T",57,61,2,,,,,,,2000,2000,4,3018,4876,321050
+4255,1980,8,17,Hekla,Iceland,Iceland-S,63.983,-19.666,1490,Stratovolcano,Historical,3,true,,,,,,,,,,,,,1,,,372070
+6569,1980,12,25,Hood,United States,US-Oregon,45.374,-121.695,3426,Stratovolcano,Historical,,false,m,1,1,1,,,,,,,,,,,,322010
+6565,1981,,,Vilyuchinsky,Russia,Kamchatka,52.7,158.28,2173,Stratovolcano,Tephrochronology,,true,A,,,1,,,,,,,,,,,,300083
+5489,1981,3,17,Etna,Italy,Italy,37.748,14.999,3357,Stratovolcano,Historical,2,true,,,,,,,,,,,10,,,,,211060
+206,1981,3,29,Semeru,Indonesia,Java,-8.108,112.922,3657,Stratovolcano,Historical,3,true,P,1,1,1,,,,,,,,,,,,263300
+2844,1981,4,27,Alaid,Russia,Kuril Is,50.861,155.565,2285,Stratovolcano,Historical,2,true,,,,,,,,,,,,,1,,,290390
+6366,1981,5,14,Semeru,Indonesia,Java,-8.108,112.922,3657,Stratovolcano,Historical,3,true,m,372,372,3,152,152,120,120,,,,,,,,263300
+5545,1981,6,30,Mayon,Philippines,Luzon-Philippines,13.257,123.685,2462,Stratovolcano,Historical,,false,m,200,200,3,,,,,,,,,,,,273030
+398,1981,9,5,Paluweh,Indonesia,Lesser Sunda Is,-8.32,121.708,875,Stratovolcano,Historical,2,true,P,,,,,,,,,,,,1,,,264150
+7525,1981,10,20,Krakatau,Indonesia,Indonesia,-6.101,105.423,285,Caldera,Historical,1,true,"A,T,W",,,,,,,,,,,,,5759,,262000
+3518,1982,3,29,"Chichon, El",Mexico,Mexico,17.36,-93.23,1150,Tuff cone,Historical,5,true,"P,T,M,S",1879,1879,4,,,1755,1755,,,3.3,3.3,2,,7221,341120
+3519,1982,4,4,"Chichon, El",Mexico,Mexico,17.36,-93.23,1150,Tuff cone,Historical,5,true,P,33,33,1,,,,,,,,,,,,341120
+2524,1982,5,17,Galunggung,Indonesia,Java,-7.25,108.058,2168,Stratovolcano,Historical,4,true,"I,T",68,68,2,,,,,,,15,15,3,,,263140
+4494,1982,5,27,"Chichon, El",Mexico,Mexico,17.36,-93.23,1150,Tuff cone,Historical,5,true,m,1,1,1,,,,,,,,,,,,341120
+3050,1983,3,8,Klyuchevskoy,Russia,Kamchatka,56.056,160.642,4754,Stratovolcano,Historical,2,true,T,1,1,1,,,,,,,,,,,,300260
+488,1983,7,23,Colo,Indonesia,Sulawesi-Indonesia,-0.162,121.601,404,Stratovolcano,Historical,4,true,,,,,,,,,,,,,2,,,266010
+447,1983,8,17,Iliwerung,Indonesia,Lesser Sunda Is,-8.532,123.573,583,Complex volcano,Historical,1,true,W,,,,,,,,,,,,,4702,,264250
+2585,1983,10,3,Miyakejima,Japan,Izu Is-Japan,34.094,139.526,775,Stratovolcano,Historical,3,true,"L,T",,,,,,,,400,400,,,2,,4990,284040
+7538,1984,6,13,Sumisujima,Japan,Izu Is-Japan,31.44,140.051,136,Submarine volcano,Historical,,false,"W,S",,,,,,,,,,,,,2154,6652,284080
+40,1984,8,15,Oku Volcanic Field,Cameroon,Africa-W,6.25,10.5,3011,Maar,Radiocarbon,,false,G,37,37,1,,,,,,,,,,5807,,224030
+739,1984,9,9,Mayon,Philippines,Luzon-Philippines,13.257,123.685,2462,Stratovolcano,Historical,3,true,M,1,1,1,,,,,,,,,,,,273030
+6473,1984,9,14,Ontakesan,Japan,Honshu-Japan,35.893,137.48,3067,Complex volcano,Historical,,false,A,29,29,1,,,,,,,,,,,,283040
+6264,1984,10,16,Etna,Italy,Italy,37.748,14.999,3357,Stratovolcano,Historical,3,true,S,1,1,1,,,,,,,,,,,,211060
+203,1985,5,10,Semeru,Indonesia,Java,-8.108,112.922,3657,Stratovolcano,Historical,3,true,A,70,70,2,,,,,,,,,,,,263300
+3835,1985,11,13,"Ruiz, Nevado del",Colombia,Colombia,4.892,-75.324,5279,Stratovolcano,Historical,3,true,M,23080,23080,4,10000,10000,,,,,,,,,,351020
+1628,1985,12,19,Etna,Italy,Italy,37.748,14.999,3357,Stratovolcano,Historical,1,true,S,1,1,1,,,,,,,,,,,,211060
+6544,1986,5,8,Akita-Yakeyama,Japan,Honshu-Japan,39.964,140.757,1366,Complex volcano,Historical,,false,G,1,1,1,,,,,,,,,,,,283260
+13,1986,7,24,Stromboli,Italy,Italy,38.789,15.213,924,Stratovolcano,Historical,2,true,T,1,1,1,,,,,,,,,,,,211040
+1719,1986,8,21,Oku Volcanic Field,Cameroon,Africa-W,6.25,10.5,3011,Maar,Radiocarbon,3,true,G,1700,1700,4,300,300,,,,,,,,5808,,224030
+1332,1986,11,15,Izu-Oshima,Japan,Izu Is-Japan,34.724,139.394,746,Stratovolcano,Historical,3,true,I,1,1,1,,,,,,,,,,,,284010
+111,1986,12,31,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,2,true,M,1,1,1,,,,,,,,,,,,263250
+5528,1987,1,25,Pacaya,Guatemala,Guatemala,14.382,-90.601,2569,Complex volcano,Historical,3,true,,,,,15,15,,,63,63,,,1,,,342110
+31,1987,4,17,Etna,Italy,Italy,37.748,14.999,3357,Stratovolcano,Historical,2,true,T,2,2,1,7,7,,,,,,,,,,211060
+4663,1987,12,1,Sirung,Indonesia,Lesser Sunda Is,-8.497,124.131,1347,Complex volcano,Historical,,true,,,125,3,,,,,,237,,5,3,,5150,264270
+6545,1988,,,Akita-Yakeyama,Japan,Honshu-Japan,39.964,140.757,1366,Complex volcano,Historical,,false,I,3,3,1,,,,,,,,,,,,283260
+486,1988,5,9,Banda Api,Pacific Ocean,Banda Sea,-4.523,129.881,596,Caldera,Historical,3,true,"T,L",4,4,1,,,,,,,,,,,,265090
+4501,1988,7,6,Arenal,Costa Rica,Costa Rica,10.463,-84.703,1670,Stratovolcano,Historical,3,true,T,1,1,1,,,,,,,,,,,,345033
+6367,1988,7,30,Semeru,Indonesia,Java,-8.108,112.922,3657,Stratovolcano,Historical,3,true,T,1,1,1,,,,,,,,,,,,263300
+4118,1988,12,25,Lonquimay,Chile,Chile-C,-38.379,-71.586,2832,Stratovolcano,Historical,3,true,T,1,1,1,,,,,,,,,,,,357100
+6446,1989,2,12,Asosan,Japan,Kyushu-Japan,32.885,131.085,1592,Caldera,Historical,,false,G,1,1,1,,,,,,,,,,,,282110
+6444,1989,8,26,Kirishimayama,Japan,Kyushu-Japan,31.934,130.862,1700,Shield volcano,Historical,,false,G,2,2,1,,,,,,,,,,,,282090
+3067,1990,2,2,Sheveluch,Russia,Kamchatka,56.653,161.36,3283,Stratovolcano,Historical,3,true,,,,,,,,,,,,,1,,,300270
+144,1990,2,10,Kelud,Indonesia,Java,-7.935,112.314,1730,Stratovolcano,Historical,4,true,"T,P",35,35,1,,,,,,,,,,,,263280
+6447,1990,3,26,Asosan,Japan,Kyushu-Japan,32.885,131.085,1592,Caldera,Historical,2,true,G,1,1,1,,,,,,,,,,,,282110
+6464,1990,4,18,Asosan,Japan,Kyushu-Japan,32.885,131.085,1592,Caldera,Historical,2,true,G,1,1,1,,,,,,,,,,,,282110
+4439,1990,5,29,Coropuna,Peru,Peru,-15.52,-72.65,6377,Stratovolcano,Historical,3,true,,,,,,,,,,,,,1,,,354003
+6284,1990,6,24,Rabaul,Papua New Guinea,New Britain-SW Pac,-4.246,152.194,688,Pyroclastic shield,Historical,,false,G,6,6,1,,,,,,,,,,,,252140
+4496,1990,7,19,Santa Maria,Guatemala,Guatemala,14.757,-91.552,3745,Stratovolcano,Historical,3,true,T,4,4,1,,,,,,,,,,,,342030
+6465,1990,10,19,Asosan,Japan,Kyushu-Japan,32.885,131.085,1592,Caldera,Historical,2,true,G,1,1,1,,,,,,,,,,,,282110
+6266,1990,11,21,Nyiragongo,"Congo, DRC",Africa-C,-1.52,29.25,3470,Stratovolcano,Historical,,false,S,1,1,1,,,,,,,,,,,,223030
+6364,1990,11,25,Kelud,Indonesia,Java,-7.935,112.314,1730,Stratovolcano,Historical,,false,m,4,4,1,,,,,,,,,,,,263280
+6564,1991,6,,Mutnovsky,Russia,Kamchatka,52.449,158.196,2288,Complex volcano,Historical,,false,I,1,1,1,,,,,,,,,,,,300060
+933,1991,6,3,Unzendake,Japan,Kyushu-Japan,32.761,130.299,1483,Complex volcano,Historical,1,true,P,43,43,1,,,,,,,,,,,,282100
+4428,1991,6,15,Pinatubo,Philippines,Luzon-Philippines,15.13,120.35,1486,Stratovolcano,Historical,6,true,"P,m,I",350,800,3,4,4,,,,,,,3,,5292,273083
+5005,1991,7,3,Karthala,Comoros,Indian O-W,-11.75,43.38,2361,Shield volcano,Historical,2,true,,,,,,,,,,,,,1,,,233010
+4442,1991,8,8,"Hudson, Cerro",Chile,Chile-S,-45.9,-72.97,1905,Stratovolcano,Historical,5,true,,,,,,,,,,,,,1,,,358057
+4458,1991,10,24,Lokon-Empung,Indonesia,Sulawesi-Indonesia,1.358,124.792,1580,Stratovolcano,Historical,1,true,"T,P",1,1,1,,,,,,,,,,,,266100
+5488,1991,12,14,Etna,Italy,Italy,37.748,14.999,3357,Stratovolcano,Historical,2,true,,,,,,,,,,,2.5,2.5,2,,,211060
+6368,1992,,,Semeru,Indonesia,Java,-8.108,112.922,3657,Stratovolcano,Historical,3,true,T,3,3,1,,,,,,,,,,,,263300
+6409,1992,1,21,Karangetang,Indonesia,Sangihe Is-Indonesia,2.781,125.407,1797,Stratovolcano,Historical,2,true,M,2,2,1,,,,,,,,,,,,267020
+6327,1992,3,18,Dieng Volcanic Complex,Indonesia,Java,-7.2,109.879,2565,Complex volcano,Historical,,false,G,1,1,1,2,2,,,,,,,,,,263200
+3726,1992,4,10,"Negro, Cerro",Nicaragua,Nicaragua,12.506,-86.702,728,Cinder cone,Historical,3,true,"T,I",11,11,1,50,50,,,,,3,3,2,,,344070
+4459,1992,5,11,Karangetang,Indonesia,Sangihe Is-Indonesia,2.781,125.407,1797,Stratovolcano,Historical,1,true,P,6,6,1,1,1,,,,,,,,,,267020
+2372,1992,7,5,Marapi,Indonesia,Sumatra,-0.38,100.474,2885,Complex volcano,Historical,2,true,T,1,1,1,5,5,,,,,,,,,,261140
+4464,1992,7,12,Pinatubo,Philippines,Luzon-Philippines,15.13,120.35,1486,Stratovolcano,Historical,1,true,m,6,6,1,,,,,,,,,,,,273083
+3294,1992,9,17,Spurr,United States,Alaska-SW,61.299,-152.251,3374,Stratovolcano,Historical,4,true,I,1,1,1,,,,,,,2,2,2,,,313040
+4502,1993,1,14,Galeras,Colombia,Colombia,1.22,-77.37,4276,Complex volcano,Historical,2,true,T,9,9,1,,,,,,,,,,,,351080
+6408,1993,1,21,Wurlali,Indonesia,Banda Sea,-7.125,128.675,868,Stratovolcano,Historical,,false,m,1,1,1,12,12,,,,,,,,,,265040
+4462,1993,2,2,Mayon,Philippines,Luzon-Philippines,13.257,123.685,2462,Stratovolcano,Historical,2,true,P,75,75,2,,,,,,,,,,,,273030
+6626,1993,3,12,Guagua Pichincha,Ecuador,Ecuador,-0.171,-78.598,4784,Stratovolcano,Historical,1,true,T,2,2,1,,,,,,,,,,,,352020
+4491,1993,4,19,Kilauea,United States,Hawaiian Is,19.421,-155.287,1222,Shield volcano,Historical,,true,A,1,1,1,22,22,,,,,,,,,,332010
+4452,1993,6,13,Krakatau,Indonesia,Indonesia,-6.101,105.423,285,Caldera,Historical,1,true,T,1,1,1,5,5,,,,,,,,,,262000
+4477,1993,6,23,Unzendake,Japan,Kyushu-Japan,32.761,130.299,1483,Complex volcano,Historical,1,true,P,1,1,1,,,,,,,,,,,,282100
+6428,1993,6,26,Pinatubo,Philippines,Luzon-Philippines,15.13,120.35,1486,Stratovolcano,Historical,1,true,m,4,4,1,,,,,,,,,,,,273083
+6429,1993,10,4,Pinatubo,Philippines,Luzon-Philippines,15.13,120.35,1486,Stratovolcano,Historical,,true,m,14,14,1,,,,,,,,,,,,273083
+2308,1994,1,15,Yasur,Vanuatu,Vanuatu-SW Pacific,-19.532,169.447,361,Stratovolcano,Historical,3,true,T,1,1,1,,,,,,,,,,,,257100
+6369,1994,2,3,Semeru,Indonesia,Java,-8.108,112.922,3657,Stratovolcano,Historical,3,true,P,6,6,1,,,,,,,,,,,,263300
+6466,1994,5,29,Asosan,Japan,Kyushu-Japan,32.885,131.085,1592,Caldera,Historical,1,true,G,1,1,1,,,,,,,,,,,,282110
+6624,1994,6,6,"Huila, Nevado del",Colombia,Colombia,2.93,-76.03,5364,Stratovolcano,Historical,,true,m,,650,3,,,,,,200,,2.4,2,,5387,351050
+7572,1994,7,8,Kilauea,United States,Hawaiian Is,19.421,-155.287,1222,Shield volcano,Historical,3,true,W,,,,,,,,,,,,,5926,,332010
+7573,1994,9,18,Rabaul,Papua New Guinea,New Britain-SW Pac,-4.246,152.194,688,Pyroclastic shield,Historical,,false,"W,S",,,,,,,,,,,,,5927,10747,252140
+2180,1994,9,19,Rabaul,Papua New Guinea,New Britain-SW Pac,-4.246,152.194,688,Pyroclastic shield,Historical,3,true,"T,W,E",4,5,1,,,,,,,86,86,4,2229,,252140
+6384,1994,11,3,Rinjani,Indonesia,Lesser Sunda Is,-8.42,116.47,3726,Stratovolcano,Historical,3,true,m,31,31,1,,,,,,,,,,,,264030
+112,1994,11,22,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,3,true,P,66,66,2,100,100,,,,,,,,,,263250
+6305,1995,2,4,Yasur,Vanuatu,Vanuatu-SW Pacific,-19.532,169.447,361,Stratovolcano,Historical,3,true,T,2,2,1,,,,,,,,,,,,257100
+6474,1995,2,11,Yakedake,Japan,Honshu-Japan,36.227,137.587,2455,Stratovolcano,Historical,1,true,T,4,4,1,,,,,,,,,,,,283070
+4388,1995,4,2,Fogo,Cape Verde,Cape Verde Is,14.95,-24.35,2829,Stratovolcano,Historical,2,true,,,,,20,20,,,10,10,,,1,,,384010
+3608,1995,4,7,Pacaya,Guatemala,Guatemala,14.382,-90.601,2569,Complex volcano,Historical,3,true,M,1,1,1,,,,,1,1,,,1,,,342110
+6404,1995,5,15,Kelimutu,Indonesia,Lesser Sunda Is,-8.77,121.82,1639,Complex volcano,Historical,,false,,1,1,1,,,,,,,,,,,,264140
+6424,1995,9,6,Melebingoy,Philippines,Mindanao-Philippines,6.113,124.892,1824,Stratovolcano,Historical,,false,,60,60,2,,,,,300,300,,,2,,,271011
+2921,1996,1,2,Karymsky,Russia,Kamchatka,54.049,159.443,1513,Stratovolcano,Historical,2,true,,,,,,,,,,,,,,2392,,300130
+3502,1996,4,30,Popocatepetl,Mexico,Mexico,19.023,-98.622,5393,Stratovolcano,Historical,3,true,,5,5,1,,,,,,,,,1,,,341090
+693,1996,8,10,Kanlaon,Philippines,Philippines-C,10.41,123.13,2422,Stratovolcano,Historical,2,true,T,3,3,1,18,18,,,,,,,,,,272020
+7539,1996,9,4,Sumisujima,Japan,Izu Is-Japan,31.44,140.051,136,Submarine volcano,Historical,,false,"S,W",,,,,,,,,,,,,2265,6499,284080
+3763,1996,9,27,Maderas,Nicaragua,Nicaragua,11.446,-85.515,1394,Stratovolcano,Holocene,,false,m,6,6,1,,,,,,,,,,,,
+4291,1996,9,30,Grimsvotn,Iceland,Iceland-NE,64.416,-17.316,1719,Caldera,Historical,3,true,,,,,,,,,,,,,1,,,373010
+2125,1996,12,3,Manam,Papua New Guinea,New Guinea-NE of,-4.08,145.037,1807,Stratovolcano,Historical,3,true,P,13,13,1,29,29,,,,,,,,,,251020
+6347,1997,1,14,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,2,true,,6,6,1,,,,,,,,,,,,263250
+4744,1997,4,17,Karangetang,Indonesia,Sangihe Is-Indonesia,2.781,125.407,1797,Stratovolcano,Historical,1,true,P,3,3,1,,,,,,,,,,,,267020
+5546,1997,6,25,Soufriere Hills,Montserrat,W Indies,16.72,-62.18,915,Stratovolcano,Historical,3,true,P,22,22,1,,,1,,,,,,,,,360050
+6546,1997,7,12,Hakkodasan,Japan,Honshu-Japan,40.659,140.877,1585,Stratovolcano,Holocene,,false,G,3,3,1,,,,,,,,,,,,283280
+4175,1997,8,1,Soufriere Hills,Montserrat,W Indies,16.72,-62.18,915,Stratovolcano,Historical,3,true,,2,2,1,,,,,,,,,,,,360050
+6370,1997,9,2,Semeru,Indonesia,Java,-8.108,112.922,3657,Stratovolcano,Historical,3,true,T,2,2,1,,,,,,,,,,,,263300
+6524,1997,9,15,Adatarayama,Japan,Honshu-Japan,37.647,140.281,1728,Stratovolcano,Historical,,false,G,4,4,1,,,,,,,,,,,,283170
+6467,1997,11,23,Asosan,Japan,Kyushu-Japan,32.885,131.085,1592,Caldera,Historical,,false,G,2,2,1,,,,,,,,,,,,282110
+4808,1997,12,26,Soufriere Hills,Montserrat,W Indies,16.72,-62.18,915,Stratovolcano,Historical,,true,,,,,,,,,,,,,,2279,,360050
+5744,1998,4,28,Kilauea,United States,Hawaiian Is,19.421,-155.287,1222,Shield volcano,Historical,,true,L,1,,,,,,,,,,,,,,332010
+6365,1998,7,,Kelud,Indonesia,Java,-7.935,112.314,1730,Stratovolcano,Historical,,false,m,10,10,1,,,,,,,,,,,,263280
+6605,1998,10,30,San Cristobal,Nicaragua,Nicaragua,12.702,-87.004,1745,Stratovolcano,Historical,,false,m,1620,1620,4,,,,,,,,,,,,344020
+4708,1999,1,20,Soufriere Hills,Montserrat,W Indies,16.72,-62.18,915,Stratovolcano,Historical,3,true,,,,,,,,,,,,,,2880,,360050
+3578,1999,5,21,Fuego,Guatemala,Guatemala,14.473,-90.88,3763,Stratovolcano,Historical,2,true,,,,,,,,,,,,,,,,342090
+5484,1999,8,15,Sheveluch,Russia,Kamchatka,56.653,161.36,3283,Stratovolcano,Historical,4,true,,,,,,,,,,,,,,,,300270
+3906,1999,10,5,Guagua Pichincha,Ecuador,Ecuador,-0.171,-78.598,4784,Stratovolcano,Historical,3,true,T,2,2,1,,,,,,,,,,,,352020
+3970,1999,10,16,Tungurahua,Ecuador,Ecuador,-1.467,-78.442,5023,Stratovolcano,Historical,3,true,T,1,1,1,4,4,,,,,,,,,,352080
+5104,2000,6,27,Miyakejima,Japan,Izu Is-Japan,34.094,139.526,775,Stratovolcano,Historical,3,true,,,1,1,,,,,,,,,1,2340,5568,284040
+6371,2000,7,27,Semeru,Indonesia,Java,-8.108,112.922,3657,Stratovolcano,Historical,3,true,T,2,2,1,5,5,,,,,,,,,,263300
+6606,2000,8,23,Arenal,Costa Rica,Costa Rica,10.463,-84.703,1670,Stratovolcano,Historical,3,true,P,2,2,1,1,1,,,,,,,,,,345033
+7587,2000,10,13,Altar,Ecuador,Ecuador,-1.67,-78.42,5321,Stratovolcano,Pleistocene,,false,"W,A",,13,1,,,,,,10,,,2,6167,,352824
+6348,2000,11,,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,2,true,A,1,1,1,,,,,,,,,,,,263250
+5745,2000,11,3,Kilauea,United States,Hawaiian Is,19.421,-155.287,1222,Shield volcano,Historical,3,true,G,2,2,1,,,,,,,,,,,,332010
+5485,2001,5,14,Etna,Italy,Italy,37.748,14.999,3357,Stratovolcano,Historical,3,true,,1,1,1,,,,,,,,,1,,,211060
+5486,2001,7,26,Etna,Italy,Italy,37.748,14.999,3357,Stratovolcano,Historical,2,true,,,,,,,,,,,,,1,,,211060
+6349,2001,8,5,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,2,true,P,2,2,1,,,,,,,,,,,,263250
+6245,2001,10,20,Stromboli,Italy,Italy,38.789,15.213,924,Stratovolcano,Historical,2,true,T,1,1,1,,,,,,,,,,,,211040
+6372,2002,,,Semeru,Indonesia,Java,-8.108,112.922,3657,Stratovolcano,Historical,3,true,T,3,3,1,,,,,,,,,,,,263300
+5505,2002,1,3,Karangetang,Indonesia,Sangihe Is-Indonesia,2.781,125.407,1797,Stratovolcano,Historical,3,true,M,,,,,,,,,,,,1,,,267020
+4964,2002,1,17,Nyiragongo,"Congo, DRC",Africa-C,-1.52,29.25,3470,Stratovolcano,Historical,1,true,L,100,100,2,400,,,,,,,,3,,,223030
+5487,2002,10,28,Etna,Italy,Italy,37.748,14.999,3357,Stratovolcano,Historical,3,true,,,,,32,32,,,,,,,2,,5659,211060
+6625,2002,11,3,Reventador,Ecuador,Ecuador,-0.077,-77.656,3562,Stratovolcano,Historical,4,true,I,,,1,,,,,,,,,1,,,352010
+4703,2002,12,30,Stromboli,Italy,Italy,38.789,15.213,924,Stratovolcano,Historical,2,true,,,,,,,,,,,,,1,2923,,211040
+4542,2003,7,12,Soufriere Hills,Montserrat,W Indies,16.72,-62.18,915,Stratovolcano,Historical,3,true,,,,,,,,,,,,,,2694,,360050
+6405,2004,1,29,Egon,Indonesia,Lesser Sunda Is,-8.676,122.455,1661,Stratovolcano,Historical,1,true,T,1,1,1,,,,,,,,,,,,264160
+5547,2004,6,8,Tengger Caldera,Indonesia,Java,-7.942,112.95,2329,Stratovolcano,Historical,2,true,T,2,,,5,,,,,,,,,,,263310
+6184,2004,10,24,Manam,Papua New Guinea,New Guinea-NE of,-4.08,145.037,1807,Stratovolcano,Historical,4,true,T,5,5,1,,,,,,,,,,,,251020
+6185,2005,1,27,Manam,Papua New Guinea,New Guinea-NE of,-4.08,145.037,1807,Stratovolcano,Historical,4,true,T,1,1,1,14,14,,,,,,,,,,251020
+6604,2005,10,1,Santa Ana,El Salvador,El Salvador,13.853,-89.63,2381,Stratovolcano,Historical,3,true,A,2,2,1,,,,,,,,,,,,343020
+5004,2005,11,25,Karthala,Comoros,Indian O-W,-11.75,43.38,2361,Shield volcano,Historical,3,true,T,1,1,1,,,,,,,,,1,,,233010
+7540,2006,1,1,Sumisujima,Japan,Izu Is-Japan,31.44,140.051,136,Submarine volcano,Historical,,false,"S,W",,,,,,,,,,,,,5795,10555,284080
+4521,2006,3,17,Raoul Island,New Zealand,Kermadec Is,-29.27,-177.92,516,Stratovolcano,Historical,1,true,T,1,1,1,,,,,,,,,,,,242030
+4623,2006,5,20,Soufriere Hills,Montserrat,W Indies,16.72,-62.18,915,Stratovolcano,Historical,3,true,P,,,,,,,,,,,,,2877,,360050
+5384,2006,6,7,Bulusan,Philippines,Luzon-Philippines,12.769,124.056,1535,Stratovolcano,Historical,2,true,,1,1,1,,,,,,,,,,,,273010
+5305,2006,6,14,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,1,true,P,2,2,1,,,,,,,,,,,,263250
+5527,2006,7,18,Tungurahua,Ecuador,Ecuador,-1.467,-78.442,5023,Stratovolcano,Historical,3,true,,1,1,1,,,,,,,,,,,,352080
+4643,2006,8,17,Tungurahua,Ecuador,Ecuador,-1.467,-78.442,5023,Stratovolcano,Historical,3,true,T,5,6,1,13,,,,,,,,3,,,352080
+5084,2006,11,30,Mayon,Philippines,Luzon-Philippines,13.257,123.685,2462,Stratovolcano,Historical,1,true,m,1266,1266,4,,,,,,,,,1,,,273030
+6186,2007,3,,Manam,Papua New Guinea,New Guinea-NE of,-4.08,145.037,1807,Stratovolcano,Historical,4,true,M,4,4,1,1,1,,,,,,,,,,251020
+4705,2007,4,18,"Huila, Nevado del",Colombia,Colombia,2.93,-76.03,5364,Stratovolcano,Historical,3,true,,,,,,,,,,,,,2,,,351050
+7524,2007,5,19,Ritter Island,Papua New Guinea,New Guinea-NE of,-5.519,148.115,75,Stratovolcano,Historical,1,true,"A,W",,,,,,,,,,,,1,5758,,251070
+6324,2007,7,7,Salak,Indonesia,Java,-6.716,106.733,2218,Stratovolcano,Historical,,false,G,6,6,1,,,,,,,,,,,,263050
+4764,2007,9,30,"Tair, Jebel at",Yemen,Red Sea,15.55,41.83,244,Stratovolcano,Historical,3,true,,7,7,1,1,1,,,,,,,,,,221010
+4884,2008,5,2,Chaiten,Chile,Chile-S,-42.835,-72.651,1122,Caldera,Holocene,4,true,,1,1,1,,,,,,,,,,,,358041
+4924,2008,8,8,Kasatochi,United States,Aleutian Is,52.177,-175.508,314,Stratovolcano,Historical,4,true,,,,,,,,,,,,,,3587,,311130
+5526,2008,8,22,Tungurahua,Ecuador,Ecuador,-1.467,-78.442,5023,Stratovolcano,Historical,3,true,M,2,2,1,2,2,,,2,2,,,1,,,352080
+4944,2008,11,20,"Huila, Nevado del",Colombia,Colombia,2.93,-76.03,5364,Stratovolcano,Historical,3,true,,10,10,1,,,,,,,,,,,,351050
+5026,2009,3,23,Redoubt,United States,Alaska-SW,60.485,-152.742,3108,Stratovolcano,Historical,3,true,,,,,,,,,,,,,1,,,313030
+5584,2009,11,30,Kilauea,United States,Hawaiian Is,19.421,-155.287,1222,Shield volcano,Historical,,true,,,,,,,,,,,,,2,,,332010
+5704,2010,1,,Tungurahua,Ecuador,Ecuador,-1.467,-78.442,5023,Stratovolcano,Historical,3,true,,,,,,,,,,,,,1,,,352080
+5124,2010,3,31,Eyjafjallajokull,Iceland,Iceland-S,63.633,-19.633,1651,Stratovolcano,Historical,2,true,,2,2,1,,,,,,,,,,,,372020
+5164,2010,5,27,Pacaya,Guatemala,Guatemala,14.382,-90.601,2569,Complex volcano,Historical,3,true,T,1,1,1,,,3,3,3,3,,,1,,,342110
+5184,2010,5,29,Zealandia Bank,United States,Mariana Is-C Pacific,16.88,145.85,0,Stratovolcano,Holocene,,true,,,,,,,,,,,,,,4822,9172,284191
+5424,2010,8,6,Karangetang,Indonesia,Sangihe Is-Indonesia,2.781,125.407,1797,Stratovolcano,Historical,3,true,,4,4,1,5,5,,,,,,,,,,267020
+5244,2010,8,30,Sinabung,Indonesia,Sumatra,3.17,98.392,2460,Stratovolcano,Holocene,3,true,,2,2,1,,,,,,,,,,,,261080
+5304,2010,10,26,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,4,true,,367,367,3,277,277,,,,,600,600,4,,,263250
+5705,2010,11,,Tungurahua,Ecuador,Ecuador,-1.467,-78.442,5023,Stratovolcano,Historical,3,true,,,,,,,,,,,,,1,,,352080
+5344,2010,12,28,Tengger Caldera,Indonesia,Java,-7.942,112.95,2329,Stratovolcano,Historical,3,true,,,,,,,,,,,,,,,,263310
+5525,2011,1,3,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,,true,M,1,1,1,1,1,,,,,,,1,,,263250
+5364,2011,1,28,Kirishimayama,Japan,Kyushu-Japan,31.934,130.862,1700,Shield volcano,Historical,3,true,,,,,,,,,,,,,1,,,282090
+5404,2011,2,23,Bulusan,Philippines,Luzon-Philippines,12.769,124.056,1535,Stratovolcano,Historical,2,true,,1,1,1,,,,,,,,,,,,273010
+5504,2011,3,18,Karangetang,Indonesia,Sangihe Is-Indonesia,2.781,125.407,1797,Stratovolcano,Historical,2,true,,,,,,,,,,,,,1,,,267020
+5706,2011,4,,Tungurahua,Ecuador,Ecuador,-1.467,-78.442,5023,Stratovolcano,Historical,3,true,,,,,,,,,,,,,1,,,352080
+5444,2011,6,4,Puyehue-Cordon Caulle,Chile,Chile-C,-40.59,-72.117,2236,Stratovolcano,Holocene,4,true,,,,,,,,,,,,,2,,,357150
+5524,2011,6,22,Nabro,Eritrea,Africa-NE,13.37,41.7,2218,Stratovolcano,Holocene,4,true,,31,31,1,,,,,,,,,1,,,221101
+5564,2011,7,9,Katla,Iceland,Iceland-S,63.633,-19.083,1490,Subglacial volcano,Historical,,true,,,,,,,,,,,,,1,,,372030
+5464,2011,7,17,Lokon-Empung,Indonesia,Sulawesi-Indonesia,1.358,124.792,1580,Stratovolcano,Historical,2,true,,1,1,1,,,,,,,,,,,,266100
+5445,2011,12,27,Gamalama,Indonesia,Halmahera-Indonesia,0.81,127.332,1714,Stratovolcano,Historical,2,true,m,4,4,1,,,,,,,,,,,,268060
+5585,2012,2,10,Kilauea,United States,Hawaiian Is,19.421,-155.287,1222,Shield volcano,Historical,,true,,,,,,,,,,,,,2,,,332010
+5746,2012,3,2,Kilauea,United States,Hawaiian Is,19.421,-155.287,1222,Shield volcano,Historical,,true,L,,,,,,,,1,,,,,,,332010
+5724,2012,12,12,Tolbachik,Russia,Kamchatka,55.832,160.326,3611,Shield volcano,Historical,3,true,,,,,,,,,,,,,1,,,300240
+5824,2013,2,,Paluweh,Indonesia,Lesser Sunda Is,-8.32,121.708,875,Stratovolcano,Historical,3,true,,,,,,,,,,,,,1,,,264150
+5784,2013,2,12,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,,true,M,1,1,1,1,1,,,,,,,1,,,263250
+5864,2013,5,7,Mayon,Philippines,Luzon-Philippines,13.257,123.685,2462,Stratovolcano,Historical,1,true,,5,5,1,8,8,,,,,,,,,,273030
+5944,2013,8,10,Paluweh,Indonesia,Lesser Sunda Is,-8.32,121.708,875,Stratovolcano,Historical,3,true,,5,5,1,,,,,,,,,,,,264150
+5964,2013,9,1,Ubinas,Peru,Peru,-16.345,-70.897,5608,Stratovolcano,Historical,2,true,,,,,,,,,,,,,1,,,354020
+5924,2013,9,4,Aira,Japan,Kyushu-Japan,31.577,130.659,1117,Stratovolcano,Historical,,true,,,,,,,,,,,,,1,,,282080
+5984,2013,9,15,Sinabung,Indonesia,Sumatra,3.17,98.392,2460,Stratovolcano,Holocene,2,true,,,,,,,,,,,,,2,,,261080
+6845,2013,12,13,Okataina,New Zealand,New Zealand,-38.157,176.507,1111,Lava dome,Historical,,false,G,1,1,1,,,,,,,,,,,,241050
+6004,2014,2,1,Sinabung,Indonesia,Sumatra,3.17,98.392,2460,Stratovolcano,Holocene,,true,,17,17,1,3,3,,,,,,,1,,,261080
+6024,2014,2,13,Kelud,Indonesia,Java,-7.935,112.314,1730,Stratovolcano,Historical,4,true,,7,7,1,,,,,4098,4098,,,3,,,263280
+6064,2014,9,27,Ontakesan,Japan,Honshu-Japan,35.893,137.48,3067,Complex volcano,Historical,3,true,,55,55,2,70,70,,,,,,,,,,283040
+6104,2014,11,10,Kilauea,United States,Hawaiian Is,19.421,-155.287,1222,Shield volcano,Historical,,true,,,,,,,,,1,1,14.5,14.5,3,,,332010
+6084,2014,11,23,Fogo,Cape Verde,Cape Verde Is,14.95,-24.35,2829,Stratovolcano,Historical,2,true,L,,,,,,,,230,230,,,2,,,384010
+6165,2014,12,18,Gamalama,Indonesia,Halmahera-Indonesia,0.81,127.332,1714,Stratovolcano,Historical,2,true,,1,1,1,4,4,,,,,,,,,,268060
+6164,2015,2,20,Sinabung,Indonesia,Sumatra,3.17,98.392,2460,Stratovolcano,Holocene,3,true,,,,,,,,,,,,,1,,,261080
+6126,2015,4,22,Calbuco,Chile,Chile-S,-41.33,-72.618,1974,Stratovolcano,Historical,4,true,,,,,,,,,,,,,2,,,358020
+7537,2015,5,2,Sumisujima,Japan,Izu Is-Japan,31.44,140.051,136,Submarine volcano,Historical,,false,"S,W",,,,,,,,,,,,,5584,10140,284080
+6144,2015,5,7,Karangetang,Indonesia,Sangihe Is-Indonesia,2.781,125.407,1797,Stratovolcano,Historical,2,true,,,,,,,,,,,,,1,,,267020
+6187,2015,7,31,Manam,Papua New Guinea,New Guinea-NE of,-4.08,145.037,1807,Stratovolcano,Historical,4,true,,,,,2,2,,,,,,,1,,,251020
+6844,2015,10,,Okataina,New Zealand,New Zealand,-38.157,176.507,1111,Lava dome,Historical,,false,I,1,1,1,,,,,,,,,,,,241050
+6204,2015,10,16,Sinabung,Indonesia,Sumatra,3.17,98.392,2460,Stratovolcano,Holocene,,true,M,1,1,1,,,,,,,,,1,,,261080
+6566,2016,5,9,Sinabung,Indonesia,Sumatra,3.17,98.392,2460,Stratovolcano,Holocene,,true,,1,1,1,4,4,,,3,,,,1,,,261080
+6567,2016,5,21,Sinabung,Indonesia,Sumatra,3.17,98.392,2460,Stratovolcano,Holocene,,true,,7,7,1,3,3,,,,,100,100,4,,,261080
+6724,2016,6,9,Yellowstone,United States,US-Wyoming,44.43,-110.67,2805,Caldera,Tephrochronology,,false,,1,1,1,,,,,,,,,,,,325010
+6704,2016,9,27,Rinjani,Indonesia,Lesser Sunda Is,-8.42,116.47,3726,Stratovolcano,Historical,2,true,,,,,,,44,44,,,,,,,,264030
+6744,2016,10,8,Asosan,Japan,Kyushu-Japan,32.885,131.085,1592,Caldera,Historical,3,true,T,,,,,,,,,,,,1,,,282110
+6965,2017,3,15,Etna,Italy,Italy,37.748,14.999,3357,Stratovolcano,Historical,,true,P,,,,10,10,,,,,,,,,,211060
+6764,2017,4,13,Sinabung,Indonesia,Sumatra,3.17,98.392,2460,Stratovolcano,Holocene,3,true,P,,,,,,,,,,,,1,,,261080
+7084,2017,6,6,Fuego,Guatemala,Guatemala,14.473,-90.88,3763,Stratovolcano,Historical,2,true,P,,,,,,,,,,,,2,,,342090
+6784,2017,7,1,Dieng Volcanic Complex,Indonesia,Java,-7.2,109.879,2565,Complex volcano,Historical,1,true,,8,8,1,11,11,,,,,,,,,,263200
+6804,2017,9,12,Campi Flegrei,Italy,Italy,40.827,14.139,458,Caldera,Historical,,false,,3,3,1,,,,,,,,,,,,211010
+6824,2017,9,23,Ambae,Vanuatu,Vanuatu-SW Pacific,-15.389,167.835,1496,Shield volcano,Historical,3,true,T,,,,,,,,,,,,1,,,257030
+6884,2017,12,18,Merapi,Indonesia,Java,-7.54,110.446,2910,Stratovolcano,Historical,,false,A,8,8,1,8,8,,,,,,,,,,263250
+6964,2017,12,27,Sinabung,Indonesia,Sumatra,3.17,98.392,2460,Stratovolcano,Holocene,,true,T,,,,,,,,,,,,2,,,261080
+6904,2018,1,5,Kadovar,Papua New Guinea,New Guinea-NE of,-3.608,144.588,365,Stratovolcano,Holocene,2,true,T,,,,,,,,,,,,1,,,251002
+6944,2018,1,13,Mayon,Philippines,Luzon-Philippines,13.257,123.685,2462,Stratovolcano,Historical,3,true,"T,P",,,,1972,1972,,,,,3.564,3.564,2,,,273030
+6924,2018,1,23,Kusatsu-Shiranesan,Japan,Honshu-Japan,36.618,138.528,2165,Stratovolcano,Historical,1,true,T,1,1,1,11,11,,,,,,,1,,,283120
+7004,2018,2,1,Kilauea,United States,Hawaiian Is,19.421,-155.287,1222,Shield volcano,Historical,1,true,G,1,1,1,3,3,,,,,,,,,,332010
+7104,2018,2,9,Kadovar,Papua New Guinea,New Guinea-NE of,-3.608,144.588,365,Stratovolcano,Holocene,2,true,W,,,,,,,,,,,,,5676,,251002
+7124,2018,3,21,Ijen,Indonesia,Java,-8.058,114.242,2769,Stratovolcano,Historical,,false,G,,,,30,30,,,,,,,,,,263350
+7144,2018,3,30,Ambae,Vanuatu,Vanuatu-SW Pacific,-15.389,167.835,1496,Shield volcano,Historical,3,true,"T,G,M",4,4,1,,,,,,,,,2,,,257030
+6864,2018,4,28,Kilauea,United States,Hawaiian Is,19.421,-155.287,1222,Shield volcano,Historical,1,true,L,,,,1,1,,,716,716,370,370,4,5678,10332,332010
+7541,2018,5,6,Sumisujima,Japan,Izu Is-Japan,31.44,140.051,136,Submarine volcano,Historical,,false,"S,W",,,,,,,,,,,,,5796,10556,284080
+7164,2018,6,3,Fuego,Guatemala,Guatemala,14.473,-90.88,3763,Stratovolcano,Historical,2,true,P,201,201,3,27,27,229,229,186,186,120,120,4,,,342090
+7184,2018,7,16,Kilauea,United States,Hawaiian Is,19.421,-155.287,1222,Shield volcano,Historical,,true,T,,,,23,23,,,,,1,1,1,,,332010
+7204,2018,8,25,Manam,Papua New Guinea,New Guinea-NE of,-4.08,145.037,1807,Stratovolcano,Historical,4,true,"L,T",,,,,,,,164,164,,,3,,,251020
+7244,2018,12,15,Ambrym,Vanuatu,Vanuatu-SW Pacific,-16.25,168.12,1334,Pyroclastic shield,Historical,2,true,"S,T,G",,,,,,,,,,,,2,,10382,257040
+7264,2018,12,22,Krakatau,Indonesia,Indonesia,-6.101,105.423,285,Caldera,Historical,4,true,W,,437,3,,31943,,10,,2844,,250,4,5699,,262000
+7284,2018,12,26,Etna,Italy,Italy,37.748,14.999,3357,Stratovolcano,Historical,2,true,S,,,,,28,,,,15,,115,4,,10383,211060
+7304,2019,1,7,Manam,Papua New Guinea,New Guinea-NE of,-4.08,145.037,1807,Stratovolcano,Historical,4,true,T,,,,,,,,,,,,1,,,251020
+7575,2019,5,2,Irazu,Costa Rica,Costa Rica,9.979,-83.852,3436,Stratovolcano,Historical,,false,W,,,,,,,,,,,,,5930,,345060
+7324,2019,5,7,Sinabung,Indonesia,Sumatra,3.17,98.392,2460,Stratovolcano,Holocene,4,true,T,,,,,,,,,,,,2,,,261080
+7344,2019,6,26,Ulawun,Papua New Guinea,New Britain-SW Pac,-5.05,151.33,2334,Stratovolcano,Historical,4,true,"P,T",,,,2,2,,,,,14,14,3,,,252120
+7345,2019,6,28,Manam,Papua New Guinea,New Guinea-NE of,-4.08,145.037,1807,Stratovolcano,Historical,4,true,"A,P,T",,,,,,,,,,,,2,,,251020
+7364,2019,7,3,Stromboli,Italy,Italy,38.789,15.213,924,Stratovolcano,Historical,2,true,"P,T,W",1,1,1,1,1,,,,,,,,5913,,211040
+7424,2019,8,28,Stromboli,Italy,Italy,38.789,15.213,924,Stratovolcano,Historical,2,true,W,,,,,,,,,,,,,5716,,211040
+7464,2019,12,9,Whakaari/White Island,New Zealand,New Zealand,-37.52,177.18,294,Stratovolcano,Historical,2,true,T,22,22,1,25,25,,,,,,,,,,241040
+7484,2020,1,12,Taal,Philippines,Luzon-Philippines,14.011,120.998,311,Stratovolcano,Historical,4,true,T,39,39,1,,,,,4573,4573,67,67,4,,,273070
+7504,2020,5,29,Ijen,Indonesia,Java,-8.058,114.242,2769,Stratovolcano,Historical,,true,"G,W, S",1,1,1,,,,,,,,,,5748,10501,263350
+7543,2021,3,,Pacaya,Guatemala,Guatemala,14.382,-90.601,2569,Complex volcano,Historical,1,true,"L,T",,,,,,,,,,,,1,,,342110
+7527,2021,3,5,Sangay,Ecuador,Ecuador,-2.005,-78.341,5286,Stratovolcano,Historical,2,true,T,,,,,,,,,,,,2,,,352090
+7528,2021,4,9,Soufriere St. Vincent,St. Vincent & the Grenadines,W Indies,13.33,-61.18,1220,Stratovolcano,Historical,4,true,"T,W",,,,,,,,,,325,325,4,5905,,360150
+7566,2021,5,19,Stromboli,Italy,Italy,38.789,15.213,924,Stratovolcano,Historical,2,true,W,,,,,,,,,,,,,5912,,211040
+7536,2021,5,22,Nyiragongo,"Congo, DRC",Africa-C,-1.52,29.25,3470,Stratovolcano,Historical,2,true,"L,I,S",32,32,1,,,,,5000,5000,,,3,,10545,223030
+7547,2021,9,19,La Palma,Spain,Canary Is,28.57,-17.83,2426,Stratovolcano,Historical,3,true,L,1,1,1,,,,,1345,1345,924,924,4,,,383010
+7550,2021,12,4,Semeru,Indonesia,Java,-8.108,112.922,3657,Stratovolcano,Historical,4,true,T,51,45,1,169,169,9,9,2970,2970,20,20,3,,,263300
+7551,2022,1,15,Hunga Tonga-Hunga Ha'apai,Tonga,Tonga-SW Pacific,-20.553,-175.384,114,Submarine volcano,Historical,6,true,W,,6,1,,20,,,,284,16.72,135.368,4,5824,,243040
+7555,2022,6,22,Popocatepetl,Mexico,Mexico,19.023,-98.622,5393,Stratovolcano,Historical,2,true,P,1,1,1,,,,,,,,,,,,341090
+7557,2022,10,9,Stromboli,Italy,Italy,38.789,15.213,924,Stratovolcano,Historical,2,true,"P,W",,,,,,,,,,,,,5865,,211040
+7558,2022,12,4,Stromboli,Italy,Italy,38.789,15.213,924,Stratovolcano,Historical,2,true,"P,W",,,,,,,,,,,,,5868,,211040
+7559,2022,12,4,Semeru,Indonesia,Java,-8.108,112.922,3657,Stratovolcano,Historical,4,true,"T,M",,,,,,,,,,,,1,,,263300
+7562,2023,1,31,East Epi,Vanuatu,Vanuatu-SW Pacific,-16.68,168.389,833,Stratovolcano,Historical,1,true,W,,,,,,,,,,,,,5906,,257060
+7560,2023,7,7,Bagana,Papua New Guinea,Bougainville-SW Paci,-6.137,155.196,1855,Lava cone,Historical,2,true,"T,G",,,,,,,,,,,,1,,,255020
+7584,2023,10,8,Sofugan,Japan,Izu Is-Japan,29.794,140.342,99,Submarine volcano,Uncertain,,true,"S,W",,,,,,,,,,,,,5891,10709,284091
+7561,2023,12,3,Marapi,Indonesia,Sumatra,-0.38,100.474,2885,Complex volcano,Historical,,true,"P,T",23,23,1,12,12,0,0,,,,,,,,261140
+7563,2023,12,18,Reykjanes,Iceland,Iceland-SW,63.817,-22.717,140,Crater rows,Historical,,true,"S,L",1,1,1,,,,,3,3,,,2,,,371020
+7567,2024,4,16,Ruang,Indonesia,Sangihe Is-Indonesia,2.3,125.37,725,Stratovolcano,Historical,,true,,,,,,,,,3200,3200,15.5,15.5,3,,,267010
+7568,2024,4,20,Ijen,Indonesia,Java,-8.058,114.242,2769,Stratovolcano,Historical,,false,,1,1,1,,,,,,,,,,,,263350
+7569,2024,5,11,Marapi,Indonesia,Sumatra,-0.38,100.474,2885,Complex volcano,Historical,2,true,M,67,67,2,33,33,20,20,521,521,,,3,,,261140
+7570,2024,6,3,Kanlaon,Philippines,Philippines-C,10.41,123.13,2422,Stratovolcano,Historical,3,true,"M,G,T",,,,,,,,2680,2680,2.5,2.5,2,,,272020
+7585,2024,7,4,Stromboli,Italy,Italy,38.789,15.213,924,Stratovolcano,Historical,2,true,,,,,,,,,,,,,,6084,,211040
+7571,2024,8,17,Sheveluch,Russia,Kamchatka,56.653,161.36,3283,Stratovolcano,Historical,4,true,,,,,,,,,,,,,,5923,10744,300270
+7576,2024,11,3,Lewotobi,Indonesia,Lesser Sunda Is,-8.542,122.775,1703,Stratovolcano,Historical,2,true,"T,P,L",9,9,1,64,64,,,23,23,,,,,,264180
+7577,2024,12,9,Kanlaon,Philippines,Philippines-C,10.41,123.13,2422,Stratovolcano,Historical,2,true,"T,P",,,0,,,,,1,1,2.2,2.2,2,,,272020
+7586,2025,3,20,Lewotobi,Indonesia,Lesser Sunda Is,-8.542,122.775,1703,Stratovolcano,Historical,2,true,"T,P",1,1,1,1,1,,,,,,,,,,264180
+7582,2025,7,29,Klyuchevskoy,Russia,Kamchatka,56.056,160.642,4754,Stratovolcano,Historical,,true,,,,,,,,,,,,,,6044,10923,300260
+7583,2025,11,23,Hayli Gubbi,Ethiopia,Africa-NE,13.51,40.722,493,Shield volcano,Holocene,,true,T,,,0,,,,,,,,,1,,,221091
+7588,2026,5,7,Dukono,Indonesia,Halmahera-Indonesia,1.699,127.878,1273,Complex volcano,Historical,,true,T,3,3,1,15,15,,,,,,,,,,268010
