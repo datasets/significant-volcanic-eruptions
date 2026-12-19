@@ -305,8 +305,8 @@
             "x": "x",
             "y": "y",
             "text": "label",
-            "dx": -6,
-            "textAnchor": "end"
+            "textAnchor": "middle",
+            "dy": 16
           }
         ]
       }
