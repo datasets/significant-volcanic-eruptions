@@ -231,7 +231,7 @@
           "label": null,
           "domain": [
             1500,
-            2070
+            2030
           ]
         },
         "y": {
@@ -305,8 +305,9 @@
             "x": "x",
             "y": "y",
             "text": "label",
-            "dx": 6,
-            "textAnchor": "start"
+            "dx": -6,
+            "textAnchor": "end",
+            "dy": 12
           }
         ]
       }
