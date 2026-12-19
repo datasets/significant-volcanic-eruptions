@@ -220,7 +220,7 @@
     {
       "name": "deaths-by-eruption",
       "title": "Tambora in 1815 killed about 60,000 people, more than all eruptions since 1950 combined",
-      "description": "Total deaths from each significant eruption since 1500 that killed people, including deaths from tsunamis it caused, on a logarithmic scale. Since 1950 eruptions have killed about 42,000 people in all; the deadliest was Nevado del Ruiz in 1985 (23,000).",
+      "description": "Total deaths from each significant eruption since 1500 that killed people, including indirect deaths from famine and disease and deaths from tsunamis it caused, on a logarithmic scale. Since 1950 eruptions have killed about 42,000 people in all; the deadliest was Nevado del Ruiz in 1985 (23,000).",
       "resourceName": "eruptions",
       "specType": "plot",
       "spec": {
@@ -231,14 +231,18 @@
           "label": null,
           "domain": [
             1500,
-            2030
+            2070
           ]
         },
         "y": {
           "grid": true,
           "label": "Deaths (log scale)",
           "type": "log",
-          "tickFormat": "~s"
+          "tickFormat": "~s",
+          "domain": [
+            1,
+            200000
+          ]
         },
         "marks": [
           {
@@ -301,8 +305,8 @@
             "x": "x",
             "y": "y",
             "text": "label",
-            "dx": -6,
-            "textAnchor": "end"
+            "dx": 6,
+            "textAnchor": "start"
           }
         ]
       }
