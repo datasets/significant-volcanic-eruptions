@@ -290,9 +290,8 @@
             "x": "x",
             "y": "y",
             "text": "label",
-            "dx": 6,
-            "textAnchor": "start",
-            "dy": -8
+            "dx": -6,
+            "textAnchor": "end"
           },
           {
             "type": "text",
