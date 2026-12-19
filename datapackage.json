@@ -291,7 +291,8 @@
             "y": "y",
             "text": "label",
             "dx": 6,
-            "textAnchor": "start"
+            "textAnchor": "start",
+            "dy": -8
           },
           {
             "type": "text",
@@ -299,15 +300,14 @@
               {
                 "x": 1985,
                 "y": 23080,
-                "label": "Nevado del Ruiz 1985"
+                "label": "Ruiz 1985"
               }
             ],
             "x": "x",
             "y": "y",
             "text": "label",
             "dx": -6,
-            "textAnchor": "end",
-            "dy": 12
+            "textAnchor": "end"
           }
         ]
       }
