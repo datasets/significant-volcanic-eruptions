@@ -1,7 +1,7 @@
 {
   "name": "significant-volcanic-eruptions",
   "title": "Significant Volcanic Eruptions since 4360 BC",
-  "description": "Tambora's eruption in 1815 killed about 60,000 people, more than all the eruptions since 1950 put together (about 42,000). About 900 significant eruptions since 4360 BC, those that killed people, caused moderate damage (about $1 million or more), reached explosivity 6 or more, or set off a tsunami or earthquake, with date, volcano, location, explosivity, deaths, injuries and damage, from NOAA's National Centers for Environmental Information. Updated monthly.",
+  "description": "Tambora's eruption in 1815 killed about 60,000 people, more than all the eruptions since 1950 put together (about 38,000). About 900 significant eruptions and other volcanic events since 4360 BC, those that killed people, caused moderate damage (about $1 million or more), reached explosivity 6 or more, or set off a tsunami or earthquake, with date, volcano, location, explosivity, deaths, injuries and damage, from NOAA's National Centers for Environmental Information. Updated monthly.",
   "status": "monitored",
   "version": "2026.12.0",
   "keywords": [
@@ -220,7 +220,7 @@
     {
       "name": "deaths-by-eruption",
       "title": "Tambora in 1815 killed about 60,000 people, more than all eruptions since 1950 combined",
-      "description": "Total deaths from each significant eruption since 1500 that killed people, including indirect deaths from famine and disease and deaths from tsunamis it caused, on a logarithmic scale. Since 1950 eruptions have killed about 42,000 people in all; the deadliest was Nevado del Ruiz in 1985 (23,000).",
+      "description": "Total deaths from each significant eruption, or other volcanic event such as a gas leak or mudflow, since 1500 that killed people, including indirect deaths from famine and disease and deaths from tsunamis it caused, on a logarithmic scale. Since 1950 eruptions have killed about 38,000 people in all; the deadliest was Nevado del Ruiz in 1985 (23,000).",
       "resourceName": "eruptions",
       "specType": "plot",
       "spec": {
